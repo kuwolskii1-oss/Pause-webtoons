@@ -28,6 +28,7 @@ Original design: **Kim's pencil sketch**, `refs/kim-sketch-original.jpg`. It's t
 ## The duo (decided)
 - **Both are kind of stupid.** Neither is the smart one. Kuwolskii is the calm kind, Kolurin the loud kind.
 - **Their smart moments show up for other people** (clients, strangers), then they go straight back to being idiots.
+- **Sarcastic play-along:** when one confuses the other, the confused one sometimes goes along with it deadpan instead of arguing ("yah but ur timing has to be elite"). The other takes it as real agreement. Either of them can do it.
 - **Lucky timing is usually on their side.** Bad plans work out by accident, and they take the credit.
 
 ## Tone and production (decided)

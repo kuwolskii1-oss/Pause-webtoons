@@ -1,4 +1,4 @@
-# Pause, Episode 1: "The Good Chair" (draft 6)
+# Pause, Episode 1: "The Good Chair" (draft 7)
 
 About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subtitle. Draft 3: **both of them are kind of stupid.** The world-jump mechanism (they pause a photo and step in) is still a placeholder.
 
@@ -6,8 +6,9 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 - **Both are kind of stupid.** Neither is the smart one. Left alone with each other they argue about nonsense and reason their way to the wrong answer with total confidence.
 - **They have smart moments, and those show up for other people.** In front of a client or a stranger, one of them will suddenly say exactly the right thing, then go straight back to being an idiot.
 - **Lucky timing is usually on their side.** Their plans are bad. Things work out anyway, by accident, a second before disaster. They take full credit.
+- **When one confuses the other, the confused one sometimes plays along sarcastically** instead of arguing ("yah but ur timing has to be elite"). The other never notices the sarcasm and takes it as agreement. Either of them can do this.
 - **Kuwolskii** is the calm kind of stupid: unbothered, "Hmm?", hands out life lessons ("it's all in the mind") that mean nothing. **He always has a crazy story that happened to him**, and he uses it to explain or justify whatever he knows or is doing. The shape is always the same: "One time I...", something absurd, told flat in three or four short sentences, ending on the rule he took from it ("Never again").
-- **Kolurin** is the loud kind of stupid: outraged, narrates the disrespect to the room ("so u just casually..."), says "fiddlesticks", and is just as wrong as Kuwolskii, only angrier about it. Kuwolskii's stories leave him **confused** almost every time; once in a while he **relates and adds on** with a story of his own, then loses the thread.
+- **Kolurin** is the loud kind of stupid: outraged, narrates the disrespect to the room ("so u just casually..."), says "fiddlesticks", and is just as wrong as Kuwolskii, only angrier about it. Kuwolskii's stories leave him **confused** almost every time; rarely he relates and adds on.
 
 ---
 
@@ -145,13 +146,13 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 
 **KOLURIN**: So what did we learn.
 
-**KUWOLSKII**: Haircuts are free if u leave fast. One time I left a barber halfway. One side done. Walked around like that three weeks. People only talked to my left side.
+**KUWOLSKII**: Haircuts are free if u leave fast.
 
-*Kolurin thinks about this for a while.*
+**KOLURIN** (flat, playing along): Yah but ur timing has to be elite.
 
-**KOLURIN**: ...mine's the right.
+**KUWOLSKII** (dead serious): Facts. One time I left a barber halfway. One side done. Walked around like that three weeks. People only talked to my left side.
 
-*They both nod. This feels like progress.*
+**KOLURIN**: Elite.
 
 *Long pause. The door opens: Mr. Odeh, back early. Both of them panic. The screen is blank.*
 
@@ -197,6 +198,6 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 - **The stupid level:** right, or should they be dumber or a bit less dumb?
 - **The smart moments** only happen with Mr. Odeh in the room (twice). Is that the pattern you meant?
 - **Luck:** Kolurin breaks the sign and it accidentally brings in customers; the client walks in right when the answer clicks. More of this, or less?
-- **Kuwolskii's stories** (the chair in the lift, the pigeon, the half haircut) now all follow the pigeon's shape. Kolurin is confused by two and relates to one. Right balance?
+- **Kuwolskii's stories** (the chair in the lift, the pigeon, the half haircut) now all follow the pigeon's shape. Kolurin is confused by one, misses one, and sarcastically plays along with one. Right balance?
 - **Catchphrases:** "it's all in the mind" (Kuwolskii), "fiddlesticks" (Kolurin). By the end Kolurin believes the mind thing.
 - The cold-open line with the n-word is kept exactly as the team wrote it and used nowhere else; the team decides whether it stays for a client-facing channel.
