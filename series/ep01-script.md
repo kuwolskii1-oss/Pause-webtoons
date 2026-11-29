@@ -1,17 +1,19 @@
-# Pause, Episode 1: "The Good Chair" (draft 2)
+# Pause, Episode 1: "The Good Chair" (draft 3)
 
-About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subtitle. Draft 2 rewrites both voices from the sample lines the team gave. The world-jump mechanism (they pause a photo and step in) is still a placeholder.
+About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subtitle. Draft 3: **both of them are kind of stupid.** The world-jump mechanism (they pause a photo and step in) is still a placeholder.
 
 ## Who they are
-- **Kuwolskii** is unbothered. Nothing is ever his fault because nothing is ever a problem: "it's all in the mind". He answers accusations with "Hmm?" and a calm little life lesson, like he's the wise one. Slow, relaxed, lowercase energy. He's wrong about facts and right about people.
-- **Kolurin** is the one who reacts. He narrates the disrespect out loud, to the room, like there's a jury: "so u just casually...". Loud, sarcastic, dramatic, and he says **"fiddlesticks"** when he'd like to say something worse. He complains the whole time he's doing excellent work. Hands in pockets until he needs them to gesture at the nonsense.
-- **Together:** Kolurin gets louder, Kuwolskii gets calmer, and that makes Kolurin louder. Kolurin does the work; Kuwolskii knows what the work is *for*.
+- **Both are kind of stupid.** Neither is the smart one. Left alone with each other they argue about nonsense and reason their way to the wrong answer with total confidence.
+- **They have smart moments, and those show up for other people.** In front of a client or a stranger, one of them will suddenly say exactly the right thing, then go straight back to being an idiot.
+- **Lucky timing is usually on their side.** Their plans are bad. Things work out anyway, by accident, a second before disaster. They take full credit.
+- **Kuwolskii** is the calm kind of stupid: unbothered, "Hmm?", hands out life lessons ("it's all in the mind") that mean nothing.
+- **Kolurin** is the loud kind of stupid: outraged, narrates the disrespect to the room ("so u just casually..."), says "fiddlesticks", and is just as wrong as Kuwolskii, only angrier about it.
 
 ---
 
 ## COLD OPEN: the studio, morning (0:00–0:25)
 
-*Kolurin at his desk, working. Kuwolskii spins slowly in his chair, eating from a lunchbox.*
+*Kolurin at his desk, frowning at a screen that is clearly showing a screensaver. Kuwolskii spins slowly in his chair, eating from a lunchbox.*
 
 **KOLURIN** (turns, clocks it): So u just casually eating from a lunchbox with Kolurin written on it.
 
@@ -23,9 +25,11 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 
 **KOLURIN** (to the empty room): Who the fiddlesticks is *anyone*. Niggas can't even have lunch round here.
 
-**KUWOLSKII** (another bite, gentle): Yuh, u gotta clear ur head bro. It's all in the mind.
+**KUWOLSKII**: Yuh, u gotta clear ur head bro. It's all in the mind.
 
-**KOLURIN**: It's all in ur *stomach*.
+**KOLURIN** (thinks about it, genuinely): ...is it?
+
+**KUWOLSKII**: Hmm? I dunno.
 
 *The door opens.*
 
@@ -33,115 +37,145 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 
 *MR. ODEH, 60s, a barber, neat as a pin. He holds an old photo in both hands like it could break.*
 
-**KUWOLSKII** (up, easy, arm around him): My guy. Sit. Take the good chair.
+**KUWOLSKII** (up, arm around him): My guy. Sit. Take the good chair.
 
-**KOLURIN**: That's *my* chair. He's giving away my chair now.
+**KOLURIN**: That's *my* chair.
 
-**KUWOLSKII**: Chairs are for everyone, bro.
+**KUWOLSKII**: It's got wheels, bro, it's nobody's chair.
+
+*Kolurin considers this. It seems to hold up. He lets it go.*
 
 *Mr. Odeh puts the photo on the desk: a small barbershop, 1974. A young barber, his father, mid-laugh, clippers in hand. A hand-painted sign above the door.*
 
 **MR. ODEH**: My father's shop. I took it over. People say I need a website. (beat) I don't want a website. I want *this*.
 
-*Kolurin stops complaining mid-breath. He leans over the photo, looking at the sign.*
+*Silence. Both of them stare at the photo. For one moment they look like professionals.*
 
-**KOLURIN** (quiet, for once): ...who painted that?
+**KOLURIN** (quiet): Who painted the sign?
 
 **MR. ODEH**: He did. One afternoon. Everyone on the street knew where to go.
 
-*Kuwolskii watches Kolurin go quiet, and smiles. He knows that look.*
+**KUWOLSKII** (gently): Then that's what we build. Somewhere everyone knows to go.
 
-**KUWOLSKII**: Give us one hour.
+*Mr. Odeh nods, moved. He leaves. The door shuts.*
+
+**KOLURIN**: What does that mean.
+
+**KUWOLSKII**: No idea. Sounded good though.
 
 ## SCENE 2: stepping in (0:55–1:10)
 
-*Mr. Odeh is gone. Kuwolskii draws the pause mark on the photo with a marker: two bars, a line.*
+*Kuwolskii draws the pause mark on the photo with a marker: two bars, a line.*
 
 **KOLURIN**: Rules. Don't touch nothing. Don't talk to nobody. Back before the flash.
 
-**KUWOLSKII**: Hmm? Yeah yeah.
+**KUWOLSKII**: What flash.
 
-**KOLURIN**: That's exactly what u said last time.
+**KOLURIN**: The... flash. There's always a flash.
 
-**KUWOLSKII**: Last time is in the past, bro. Let it go.
+**KUWOLSKII**: Why.
 
-**KOLURIN**: U got us CHASED last time.
+**KOLURIN**: I dunno, it's a photo.
 
-*Kuwolskii presses the mark. The studio drains of sound. The photo's warm, grainy colour spreads over the desk, the walls, them.*
+*They both nod. Good enough. Kuwolskii presses the mark. The photo's warm, grainy colour spreads over the desk, the walls, them.*
 
 ## SCENE 3: 1974 (1:10–2:15)
 
-*The street outside the shop. Soft grain, warm colour, and everything frozen: a man mid-step, a bird hanging in the air. The two of them are the only things moving.*
+*The street outside the shop. Soft grain, warm colour, everything frozen: a man mid-step, a bird hanging in the air. They are the only things moving.*
 
-*Kolurin goes straight to the sign. Up close, the brush strokes show. Three colours. The letters aren't quite even.*
+*Kolurin squints up at the sign. Brush strokes. Three colours. The letters aren't even.*
 
-**KOLURIN**: It's crooked. Why is it so good if it's crooked. That's so annoying.
+**KOLURIN**: It's crooked.
 
-**KUWOLSKII**: It's all in the hand, bro.
+**KUWOLSKII**: So fix it.
 
-**KOLURIN**: Stop saying things.
+*Kolurin reaches up and pushes one end of the sign. Now it's much more crooked. They look at it.*
 
-*Kuwolskii has drifted inside. The barber is frozen mid-laugh. The chair is empty. Kuwolskii looks at the chair. Looks at Kolurin through the window.*
+**KOLURIN**: That's better.
 
-**KOLURIN** (through the glass): No. No. Don't u dare. What did we JUST say.
+**KUWOLSKII**: Way better.
 
-*Kuwolskii sits in the chair.*
+*Kuwolskii drifts inside. The barber is frozen mid-laugh. The chair is empty.*
 
-*The world lurches. Unpaused. Noise floods in: clippers, a radio, the street. The barber finishes his laugh, sees a customer, and sweeps the cape around Kuwolskii's neck.*
+**KOLURIN** (through the window): Don't sit in the chair.
+
+**KUWOLSKII**: I'm not gonna sit in the chair.
+
+*He sits in the chair.*
+
+*The world lurches. Unpaused. Clippers, a radio, the street. The barber finishes his laugh, sees a customer, sweeps the cape around Kuwolskii's neck.*
 
 **BARBER**: Cap off.
 
-**KUWOLSKII** (calm as ever): Just a little off the top.
+**KUWOLSKII** (calm): Just a little off the top.
 
-*He takes his cap off. We don't see his head: the barber is in the way.*
+*Kolurin runs in to drag him out, trips on the doorstep, and lands in the waiting bench between two old men, who shift over for him like he's a regular.*
 
-**KOLURIN** (outside, to the bird that just started flying again): One rule. He had ONE rule. Fiddlesticks.
+*QUICK CUTS: Kolurin, stuck on the bench, a sweet from the jar somehow in his hand. The barber greeting everyone who passes by name. A kid. An old man in no hurry to leave. Nobody selling anything. Kolurin, chewing, watching it all without meaning to.*
 
-*QUICK CUTS: the barber working, greeting everyone who passes the door by name. A kid gets a sweet from a jar. An old man is in no hurry to leave. Nobody is selling anything. Kolurin in the doorway, arms crossed, still mad, watching all of it. The mad slowly drains off his face.*
+**OLD MAN** (to Kolurin, nodding at the barber): Thirty years. Never once asked my name twice.
 
-**KOLURIN** (to himself): Oh. It's not the sign.
+**KOLURIN** (mouth full): That's crazy.
+
+*The sign outside, hanging by one end since Kolurin "fixed" it, finally swings down and lands upright against the doorway, at street level, where everyone walking past reads it and comes in. The shop fills up. The barber looks delighted.*
+
+**KUWOLSKII** (from the chair): See. Way better.
 
 *Across the street, a photographer raises a camera.*
 
-**KOLURIN**: Flash. FLASH. Bro, MOVE.
+**KOLURIN**: FLASH. There IS a flash. I was right. I'm never right.
 
-*Kuwolskii strolls out mid-haircut, putting his cap back on, in no hurry at all. The barber shouts after him, laughing. Kolurin drags him by the hood. FLASH. White.*
+*They run, Kuwolskii mid-haircut, cape still on. Kolurin goes back for a second sweet. FLASH. White.*
 
 ## SCENE 4: back at base (2:15–2:50)
 
-*The studio. The photo is on the desk as before, except now, at the edge of the frame, there's a blur: someone in a cap, being dragged.*
+*The studio. The photo is back on the desk, except now the sign in it is leaning in the doorway, the shop is full, and at the edge of the frame there's a blur in a cape.*
 
-**KOLURIN**: U're in the photo. U are IN the man's family photo.
+**KOLURIN**: We changed the photo.
 
-**KUWOLSKII** (looks): I look good though.
+**KUWOLSKII**: We improved the photo.
 
-*Kolurin sits down and starts working, fast, still muttering. Kuwolskii leans on the desk.*
+*They sit at the computer. Neither of them types.*
 
-**KUWOLSKII**: So what we learn.
+**KOLURIN**: So what did we learn.
 
-**KOLURIN**: The sign. Three colours, hand-painted letters, big, up top. (keeps typing) But that's not why people came.
+**KUWOLSKII**: Haircuts are free if u leave fast.
 
-**KUWOLSKII**: Why'd they come?
+**KOLURIN**: The sweets were good.
 
-**KOLURIN**: He knew everybody's name.
+*Long pause. The door opens: Mr. Odeh, back early. Both of them panic. The screen is blank.*
 
-**KUWOLSKII** (finger gun, soft): It's all in the people, bro.
+**MR. ODEH**: Well?
 
-**KOLURIN**: ...I hate that u're right.
+*Silence. Kolurin looks at the photo. Something actually lines up in his head.*
 
-*TIME CUT. On screen: Mr. Odeh's site. The hand-painted sign as the header, three colours, uneven on purpose. No "book now", no pop-ups. Just: "Come in. We'll know your name by the second visit." and the opening hours.*
+**KOLURIN**: Ur dad never asked nobody's name twice.
 
-*Mr. Odeh stands behind them, looking at it for a long time. He says nothing. He puts a hand on Kolurin's shoulder. Kolurin, for once, has nothing to say.*
+*Mr. Odeh stops.*
+
+**KUWOLSKII** (catching it): So the site don't sell nothing. It's the sign, big, his letters. And one line.
+
+*He types it with two fingers. On screen, under the hand-painted sign: "Come in. We'll know your name by the second visit."*
+
+*Mr. Odeh looks at it for a long time. He says nothing. He puts a hand on each of their shoulders.*
+
+*He leaves. The door shuts.*
+
+**KOLURIN**: How did we do that.
+
+**KUWOLSKII**: It's all in the mind, bro.
+
+**KOLURIN**: ...yeah. Yeah, it is.
 
 ## TAG (2:50–3:00)
 
-*Later. Kolurin, at his desk, opens his new lunchbox. It's empty except for a note in Kuwolskii's handwriting: "it's all in the mind".*
+*Kolurin opens his lunchbox. Empty.*
 
-**KOLURIN** (to the room): Fiddlesticks.
+**KOLURIN**: Fiddlesticks.
 
-*Behind him, Kuwolskii adjusts his cap. Something under it is clearly a different shape now.*
+*Kuwolskii still has the barber's cape on. Something under his cap is clearly a different shape now.*
 
-**KOLURIN**: And show me the haircut.
+**KOLURIN**: Show me the haircut.
 
 **KUWOLSKII**: Hmm?
 
@@ -150,7 +184,8 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 ---
 
 ## What to react to
-- Do these sound like them now? Mark any line that's off and say how they'd really put it.
-- Kuwolskii's refrain, "it's all in the ___", comes back four times (mind, hand, people, the note). Keep it as his catchphrase, or is that too much?
-- Kolurin goes quiet twice (the sign, the hand on his shoulder). Keep those soft beats, or should he stay loud all the way?
-- The cold-open line with the n-word is kept exactly as the team wrote it, and used nowhere else. Since the channel also sells Pause to clients, decide whether that line stays as is or gets a swap.
+- **The stupid level:** right, or should they be dumber or a bit less dumb?
+- **The smart moments** only happen with Mr. Odeh in the room (twice). Is that the pattern you meant?
+- **Luck:** Kolurin breaks the sign and it accidentally brings in customers; the client walks in right when the answer clicks. More of this, or less?
+- **Catchphrases:** "it's all in the mind" (Kuwolskii), "fiddlesticks" (Kolurin). By the end Kolurin believes the mind thing.
+- The cold-open line with the n-word is kept exactly as the team wrote it and used nowhere else; the team decides whether it stays for a client-facing channel.
