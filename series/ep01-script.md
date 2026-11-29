@@ -1,4 +1,4 @@
-# Pause, Episode 1: "The Good Chair" (draft 5)
+# Pause, Episode 1: "The Good Chair" (draft 6)
 
 About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subtitle. Draft 3: **both of them are kind of stupid.** The world-jump mechanism (they pause a photo and step in) is still a placeholder.
 
@@ -145,13 +145,13 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 
 **KOLURIN**: So what did we learn.
 
-**KUWOLSKII**: Haircuts are free if u leave fast. One time I left a restaurant fast. Waiter chased me four streets just to give me my change. Never paid first again.
+**KUWOLSKII**: Haircuts are free if u leave fast. One time I left a barber halfway. One side done. Walked around like that three weeks. People only talked to my left side.
 
-**KOLURIN** (blank stare, then, slowly): ...one time a waiter gave me somebody else's change. I kept walking.
+*Kolurin thinks about this for a while.*
 
-**KUWOLSKII**: See.
+**KOLURIN**: ...mine's the right.
 
-**KOLURIN**: Wait. What are we talking about.
+*They both nod. This feels like progress.*
 
 *Long pause. The door opens: Mr. Odeh, back early. Both of them panic. The screen is blank.*
 
@@ -197,6 +197,6 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 - **The stupid level:** right, or should they be dumber or a bit less dumb?
 - **The smart moments** only happen with Mr. Odeh in the room (twice). Is that the pattern you meant?
 - **Luck:** Kolurin breaks the sign and it accidentally brings in customers; the client walks in right when the answer clicks. More of this, or less?
-- **Kuwolskii's stories** (the chair in the lift, the pigeon, the waiter) now all follow the pigeon's shape. Kolurin is confused by two and relates to one. Right balance?
+- **Kuwolskii's stories** (the chair in the lift, the pigeon, the half haircut) now all follow the pigeon's shape. Kolurin is confused by two and relates to one. Right balance?
 - **Catchphrases:** "it's all in the mind" (Kuwolskii), "fiddlesticks" (Kolurin). By the end Kolurin believes the mind thing.
 - The cold-open line with the n-word is kept exactly as the team wrote it and used nowhere else; the team decides whether it stays for a client-facing channel.
