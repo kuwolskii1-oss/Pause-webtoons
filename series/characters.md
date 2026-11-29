@@ -14,7 +14,7 @@ Original design: **Kim's pencil sketch**, `refs/kim-sketch-original.jpg`. It's t
 - Default outfit: oversized plain hoodie, baggy cargo pants with a side pocket, chunky sneakers. Outfits can change.
 - **Cap direction:** forward or backward, but the same for a whole video.
 - Signature: the **finger gun** with three motion lines **"///"**.
-- Personality: unbothered. Answers everything with "Hmm?" and a calm life lesson ("it's all in the mind"). Touches everything; his life lessons mean nothing.
+- Personality: unbothered. Answers everything with "Hmm?" and a calm life lesson ("it's all in the mind"). Touches everything; his life lessons mean nothing. Always has a crazy story that happened to him, which he uses to explain or justify what he knows or does; told flat, never finished or proven.
 - Code rig: `cap()` in `lib/characters.js` (rig id `ck`), with a back view for the sketch pose.
 
 ### Decided
