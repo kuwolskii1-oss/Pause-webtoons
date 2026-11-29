@@ -6,7 +6,7 @@ Original design: **Kim's pencil sketch**, `refs/kim-sketch-original.jpg`. It's t
 - Short twisted locs on top, faded sides, heavy angry eyebrows, permanently unimpressed.
 - Default outfit: oversized plain collared button-up, very baggy wide trousers, chunky sneakers. Outfits can change (see below).
 - **Hands in pockets**, almost always, even when kicking things.
-- Personality: the one who reacts. Loud, sarcastic, narrates the disrespect to the room ("so u just casually..."), says "fiddlesticks". Just as wrong as Kuwolskii, only angrier about it.
+- Personality: the one who reacts. Loud, sarcastic, narrates the disrespect to the room ("so u just casually..."), says "fiddlesticks". Just as wrong as Kuwolskii, only angrier about it. Usually confused by Kuwolskii's stories; rarely relates and adds on with one of his own.
 - Code rig: `locs()` in `lib/characters.js` (rig id `lk`).
 
 ## Kuwolskii (RIGHT in Kim's sketch, drawn from behind)
@@ -14,7 +14,7 @@ Original design: **Kim's pencil sketch**, `refs/kim-sketch-original.jpg`. It's t
 - Default outfit: oversized plain hoodie, baggy cargo pants with a side pocket, chunky sneakers. Outfits can change.
 - **Cap direction:** forward or backward, but the same for a whole video.
 - Signature: the **finger gun** with three motion lines **"///"**.
-- Personality: unbothered. Answers everything with "Hmm?" and a calm life lesson ("it's all in the mind"). Touches everything; his life lessons mean nothing. Always has a crazy story that happened to him, which he uses to explain or justify what he knows or does; told flat, never finished or proven.
+- Personality: unbothered. Answers everything with "Hmm?" and a calm life lesson ("it's all in the mind"). Touches everything; his life lessons mean nothing. Always has a crazy story that happened to him, which he uses to explain or justify what he knows or does; always shaped "One time I...", something absurd in three or four flat sentences, ending on the rule he took from it ("Never again").
 - Code rig: `cap()` in `lib/characters.js` (rig id `ck`), with a back view for the sketch pose.
 
 ### Decided

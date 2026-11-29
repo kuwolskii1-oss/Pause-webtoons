@@ -1,4 +1,4 @@
-# Pause, Episode 1: "The Good Chair" (draft 4)
+# Pause, Episode 1: "The Good Chair" (draft 5)
 
 About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subtitle. Draft 3: **both of them are kind of stupid.** The world-jump mechanism (they pause a photo and step in) is still a placeholder.
 
@@ -6,8 +6,8 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 - **Both are kind of stupid.** Neither is the smart one. Left alone with each other they argue about nonsense and reason their way to the wrong answer with total confidence.
 - **They have smart moments, and those show up for other people.** In front of a client or a stranger, one of them will suddenly say exactly the right thing, then go straight back to being an idiot.
 - **Lucky timing is usually on their side.** Their plans are bad. Things work out anyway, by accident, a second before disaster. They take full credit.
-- **Kuwolskii** is the calm kind of stupid: unbothered, "Hmm?", hands out life lessons ("it's all in the mind") that mean nothing. **He always has a crazy story that happened to him**, and he uses it to explain or justify whatever he knows or is doing. The stories are told flat, like they're normal, and never get finished or proven.
-- **Kolurin** is the loud kind of stupid: outraged, narrates the disrespect to the room ("so u just casually..."), says "fiddlesticks", and is just as wrong as Kuwolskii, only angrier about it.
+- **Kuwolskii** is the calm kind of stupid: unbothered, "Hmm?", hands out life lessons ("it's all in the mind") that mean nothing. **He always has a crazy story that happened to him**, and he uses it to explain or justify whatever he knows or is doing. The shape is always the same: "One time I...", something absurd, told flat in three or four short sentences, ending on the rule he took from it ("Never again").
+- **Kolurin** is the loud kind of stupid: outraged, narrates the disrespect to the room ("so u just casually..."), says "fiddlesticks", and is just as wrong as Kuwolskii, only angrier about it. Kuwolskii's stories leave him **confused** almost every time; once in a while he **relates and adds on** with a story of his own, then loses the thread.
 
 ---
 
@@ -41,13 +41,13 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 
 **KOLURIN**: That's *my* chair.
 
-**KUWOLSKII**: It's got wheels, bro, it's nobody's chair. My uncle had a chair with wheels. One night it rolled out the house. Down the hill. Never came back. He saw it two years later in another city.
+**KUWOLSKII**: One time I said "that's my chair" about a chair. Turned around, it had rolled into a lift. Doors closed. Went up without me. Never claimed a chair again.
 
-**KOLURIN**: ...doing what?
+**KOLURIN** (lost): ...which floor?
 
-**KUWOLSKII**: Hmm? Just living.
+**KUWOLSKII**: Hmm?
 
-*Kolurin considers this. It seems to hold up. He lets it go.*
+*Kolurin stays confused. The chair is gone anyway: Mr. Odeh is sitting in it.*
 
 *Mr. Odeh puts the photo on the desk: a small barbershop, 1974. A young barber, his father, mid-laugh, clippers in hand. A hand-painted sign above the door.*
 
@@ -145,9 +145,13 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 
 **KOLURIN**: So what did we learn.
 
-**KUWOLSKII**: Haircuts are free if u leave fast. Same as weddings. I learned that at a wedding one time. Wasn't my wedding. Wasn't really a wedding by the end.
+**KUWOLSKII**: Haircuts are free if u leave fast. One time I left a restaurant fast. Waiter chased me four streets just to give me my change. Never paid first again.
 
-**KOLURIN**: What does that have to do with... (gives up) The sweets were good.
+**KOLURIN** (blank stare, then, slowly): ...one time a waiter gave me somebody else's change. I kept walking.
+
+**KUWOLSKII**: See.
+
+**KOLURIN**: Wait. What are we talking about.
 
 *Long pause. The door opens: Mr. Odeh, back early. Both of them panic. The screen is blank.*
 
@@ -193,6 +197,6 @@ About 3 minutes, YouTube 16:9. No voices yet, so every line is an on-screen subt
 - **The stupid level:** right, or should they be dumber or a bit less dumb?
 - **The smart moments** only happen with Mr. Odeh in the room (twice). Is that the pattern you meant?
 - **Luck:** Kolurin breaks the sign and it accidentally brings in customers; the client walks in right when the answer clicks. More of this, or less?
-- **Kuwolskii's stories** (the uncle's chair, the pigeon, the wedding): three in this draft. Right amount? Should Kolurin believe them, question them, or ignore them?
+- **Kuwolskii's stories** (the chair in the lift, the pigeon, the waiter) now all follow the pigeon's shape. Kolurin is confused by two and relates to one. Right balance?
 - **Catchphrases:** "it's all in the mind" (Kuwolskii), "fiddlesticks" (Kolurin). By the end Kolurin believes the mind thing.
 - The cold-open line with the n-word is kept exactly as the team wrote it and used nowhere else; the team decides whether it stays for a client-facing channel.
