@@ -6,7 +6,7 @@ Original design: **Kim's pencil sketch**, `refs/kim-sketch-original.jpg`. It's t
 - Short twisted locs on top, faded sides, heavy angry eyebrows, permanently unimpressed.
 - Default outfit: oversized plain collared button-up, very baggy wide trousers, chunky sneakers. Outfits can change (see below).
 - **Hands in pockets**, almost always, even when kicking things.
-- Personality: deadpan, hard to impress, does the physical work. A smile from him is a big moment.
+- Personality: the one who reacts. Loud, sarcastic, narrates the disrespect to the room ("so u just casually..."), says "fiddlesticks". Complains the whole time he does excellent work. Going quiet is his big moment.
 - Code rig: `locs()` in `lib/characters.js` (rig id `lk`).
 
 ## Kuwolskii (RIGHT in Kim's sketch, drawn from behind)
@@ -14,7 +14,7 @@ Original design: **Kim's pencil sketch**, `refs/kim-sketch-original.jpg`. It's t
 - Default outfit: oversized plain hoodie, baggy cargo pants with a side pocket, chunky sneakers. Outfits can change.
 - **Cap direction:** forward or backward, but the same for a whole video.
 - Signature: the **finger gun** with three motion lines **"///"**.
-- Personality: playful, first to touch everything, sets off the magic with a "pew".
+- Personality: unbothered. Answers everything with "Hmm?" and a calm life lesson ("it's all in the mind"). Touches everything, wrong about facts, right about people.
 - Code rig: `cap()` in `lib/characters.js` (rig id `ck`), with a back view for the sketch pose.
 
 ### Decided
