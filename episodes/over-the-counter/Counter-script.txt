@@ -1,0 +1,50 @@
+PAUSE    /    OVER THE COUNTER
+
+000.15   Kuwolskii   Yo, see that burger ad?
+001.85   Kolurin     Yeah, why?
+002.64   Kuwolskii   That's me.
+003.63   Kolurin     You're the burger?
+004.89   Kuwolskii   The hand, man! Holding the burger.
+007.09   Kolurin     Wait. They paid you for that?
+009.01   Kuwolskii   I got to keep the fries.
+011.55   Kolurin     Both of them?
+014.25   Kuwolskii   One was for the ride home.
+015.99   Kolurin     Hold up. That's our three o'clock.
+017.97   Kuwolskii   The burger?
+018.90   Kolurin     The client. They want us to fix their website.
+021.52   Kuwolskii   What's wrong with it?
+022.85   Kolurin     You tell me. Order lunch.
+024.55   Kuwolskii   Easy.
+025.69   Kuwolskii   Our story. Born in a garage in nineteen eighty six...
+028.83   Kolurin     I said order lunch.
+029.97   Kuwolskii   I'm trying. His dad just got to America.
+032.93   Kolurin     Give me that.
+034.24   Kolurin     Fiddlesticks.
+035.10   Kuwolskii   What?
+036.12   Kolurin     I just subscribed to their newsletter.
+038.02   Kuwolskii   Oh, good. Ask 'em where they are.
+040.20   Kolurin     You worked there!
+041.15   Kuwolskii   For eleven minutes. In a garage.
+043.67   Kolurin     Wait. What did you just ask me?
+045.54   Kuwolskii   Where are they?
+046.56   Kolurin     And what did I want?
+047.63   Kuwolskii   A burger.
+048.87   Kolurin     That's the whole first screen.
+050.53   Kuwolskii   Show the burger. Tell me where. Let me order.
+053.21   Kolurin     And move the family history...
+054.72   Kuwolskii   Below the fries.
+056.05   Kolurin     Try it now.
+057.13   Kuwolskii   Double. Pickup. Twelve minutes.
+059.39   Kolurin     See? Two taps.
+060.64   Kuwolskii   You know what this needs?
+062.31   Kolurin     If you say your hand...
+063.76   Kuwolskii   My hand.
+064.73   Kolurin     Absolutely not.
+066.37   Kuwolskii   We just got an order.
+067.81   Kolurin     Already? Who from?
+069.35   Kuwolskii   You.
+069.99   Kolurin     I was testing it!
+071.02   Kuwolskii   Good news. You earned a free side.
+072.94   Kolurin     Don't.
+074.02   Kuwolskii   We can split it.
+

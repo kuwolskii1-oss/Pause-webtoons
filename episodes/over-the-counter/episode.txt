@@ -1,0 +1,48 @@
+W|0.15|Yo, see that burger ad?
+K|1.76|Yeah, why?
+W|2.64|That's me.
+K|3.57|You're the burger?
+W|4.89|The hand, man! Holding the burger.
+K|6.94|Wait. They paid you for that?
+W|9.01|I got to keep the fries.
+K|11.55|Both of them?
+W|14.25|One was for the ride home.
+K||Hold up. That's our three o'clock.
+W||The burger?
+K||The client. They want us to fix their website.
+W||What's wrong with it?
+K||You tell me. Order lunch.
+W||Easy.
+W||Our story. Born in a garage in nineteen eighty six...
+K||I said order lunch.
+W||I'm trying. His dad just got to America.
+K||Give me that.
+K||Fiddlesticks.
+W||What?
+K||I just subscribed to their newsletter.
+W||Oh, good. Ask 'em where they are.
+K||You worked there!
+W||For eleven minutes. In a garage.
+K||Wait. What did you just ask me?
+W||Where are they?
+K||And what did I want?
+W||A burger.
+K||That's the whole first screen.
+W||Show the burger. Tell me where. Let me order.
+K||And move the family history...
+W||Below the fries.
+K||Try it now.
+W||Double. Pickup. Twelve minutes.
+K||See? Two taps.
+W||You know what this needs?
+K||If you say your hand...
+W||My hand.
+K||Absolutely not.
+W||We just got an order.
+K||Already? Who from?
+W||You.
+K||I was testing it!
+W||Good news. You earned a free side.
+K||Don't.
+W||We can split it.
+
