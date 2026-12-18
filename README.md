@@ -10,6 +10,7 @@ Direction: a grounded, sitcom-style series. Scenes are filmed or generated with 
 - `tools/render.js` - renders an episode to MP4: `node tools/render.js episodes/01-bean-there` (needs Playwright + ffmpeg).
 - `series/concept.md` - the series concept: YouTube 16:9, about 3 min, world-jumping premise, production approach.
 - `series/production-method.md` - how an episode gets made: keyframes first, then short animated shots; model candidates and costs.
+- `episodes/ep01-good-chair/` - Episode 1 animatic: `shots.py` (shot list), `build.py` (temp voices + cards), `animatic.mp4`, `shotlist.md`.
 - `series/ep01-script.md` - Episode 1 script draft ("The Good Chair"), written to dial in the two personalities.
 - `series/pilot-barcelona.md` - pilot script: Kolurin (locs) and Kuwolskii (cap) in real-life Barcelona, plus the footage shot list.
 - `tools/composite.js` - draws an animated cartoon shot on a transparent layer and lays it over a real video plate: `node tools/composite.js <shot.html> <plate.mp4> <out.mp4>`.

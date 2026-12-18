@@ -43,6 +43,18 @@ Assemble in code (ffmpeg, as already used for the tests): shots in order, subtit
 ### 6. Check
 Every shot is checked against the character pack before it goes in: faces, proportions, cap direction, goatee, no logos, style not gone realistic.
 
+## Review gate: the animatic comes first
+Before any keyframe or video is generated, every episode exists as an **animatic**: one card per shot, timed to temp voices, with subtitles (`episodes/ep01-good-chair/build.py`). The team watches it and signs off on the story, the jokes and the timing. Only then do keyframes get made, and the keyframe board gets a second sign-off before any video.
+
+- **Audio first.** The voice track sets the length of every shot; pictures are cut to it, never the other way round.
+- **Temp voices:** Kokoro (free, runs locally). Kuwolskii = `am_echo`, Kolurin = `am_fenrir`, same as Codex's temp cast. Placeholders only, until the team records or clones their own voices, and only with each speaker's consent.
+
+## What Codex's "Over the Counter" taught us (branch `codex/over-the-counter`)
+A 78-second rough short made with ChatGPT Codex: 3D blocking (CMU motion capture, a Python renderer), Kokoro temp voices with phoneme timings driving simple mouth shapes, and UI inserts.
+- **Keep:** the script. It nails the formula: they solve the client's website by accident while failing to order lunch, and the lesson (show the burger, say where, let me order) lands as a joke. Also keep audio-first timing, phoneme timings for later lip sync, phone and website **UI inserts as punchlines**, and a POV shot.
+- **Don't keep:** the look. Projected textures on 3D mannequins read as toys again (the "Roblox" problem), not as Kim's drawings. Use 3D only as invisible blocking for camera and staging, if at all.
+- **Format:** it's 3:4 vertical, a good fit for Shorts and Reels. Episodes stay 16:9; shorts like this can be the vertical companion format.
+
 ## Which video model: decide by test, not by blogs
 Candidates, from the research:
 
