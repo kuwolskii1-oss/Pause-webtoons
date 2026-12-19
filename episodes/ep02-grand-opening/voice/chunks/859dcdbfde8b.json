@@ -1,0 +1,51 @@
+{
+ "who": [
+  "W",
+  "R"
+ ],
+ "lines": [
+  {
+   "shot": "14",
+   "ev": 1,
+   "who": "W",
+   "text": "Yeah.",
+   "say": "Yeah.",
+   "start": 0.0,
+   "end": 0.32,
+   "missing": false
+  },
+  {
+   "shot": "14",
+   "ev": 3,
+   "who": "W",
+   "text": "Never seen it. Just felt like saying yeah.",
+   "say": "Never seen it. Just felt like saying yeah.",
+   "start": 0.42,
+   "end": 2.24,
+   "missing": false
+  },
+  {
+   "shot": "15",
+   "ev": 0,
+   "who": "R",
+   "text": "Nineteen ninety-six. One commercial. Line out the door.",
+   "say": "Nineteen ninety-six. One commercial. Line out the door.",
+   "start": 2.58,
+   "end": 5.56,
+   "missing": false
+  },
+  {
+   "shot": "15",
+   "ev": 2,
+   "who": "R",
+   "text": "Then nothing. For twenty-eight years.",
+   "say": "Then nothing. For twenty-eight years.",
+   "start": 5.84,
+   "end": 8.28,
+   "missing": false
+  }
+ ],
+ "score": 0.889,
+ "heard": "yeah never seen it just felt like saying yeah 1996 one commercial line out the door then nothing for 28 years",
+ "dur": 8.492
+}

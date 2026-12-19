@@ -1,0 +1,1217 @@
+{
+ "f6905cb14116": {
+  "who": [
+   "K",
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "02",
+    "ev": 0,
+    "who": "K",
+    "text": "...u good?",
+    "say": "You good?",
+    "start": 0.0,
+    "end": 0.4,
+    "missing": false
+   },
+   {
+    "shot": "03",
+    "ev": 0,
+    "who": "W",
+    "text": "Testing the floor.",
+    "say": "Testing the floor.",
+    "start": 0.94,
+    "end": 1.54,
+    "missing": false
+   },
+   {
+    "shot": "04",
+    "ev": 0,
+    "who": "K",
+    "text": "For what.",
+    "say": "For what.",
+    "start": 1.66,
+    "end": 2.06,
+    "missing": false
+   },
+   {
+    "shot": "05",
+    "ev": 0,
+    "who": "W",
+    "text": "Lumbar.",
+    "say": "Lumbar.",
+    "start": 2.12,
+    "end": 2.68,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "you good testing the floor for what lumbar",
+  "dur": 2.98
+ },
+ "50a992b89e6c": {
+  "who": [
+   "W",
+   "K"
+  ],
+  "lines": [
+   {
+    "shot": "05",
+    "ev": 2,
+    "who": "W",
+    "text": "It's elite.",
+    "say": "It's elite.",
+    "start": 0.0,
+    "end": 0.62,
+    "missing": false
+   },
+   {
+    "shot": "06",
+    "ev": 0,
+    "who": "K",
+    "text": "So u just casually lying on the floor at work.",
+    "say": "So you just casually lying on the floor at work.",
+    "start": 0.8,
+    "end": 2.76,
+    "missing": false
+   },
+   {
+    "shot": "07",
+    "ev": 0,
+    "who": "W",
+    "text": "Hmm? This is work.",
+    "say": "Hmm? This is work.",
+    "start": 3.12,
+    "end": 4.06,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "it's elite so you just casually lying on the floor at work hmm this is work",
+  "dur": 4.156
+ },
+ "78e5bb4878de": {
+  "who": [
+   "V"
+  ],
+  "lines": [
+   {
+    "shot": "08",
+    "ev": 4,
+    "who": "V",
+    "text": "Sign here.",
+    "say": "Sign here.",
+    "start": 0.0,
+    "end": 1.0,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "sign here",
+  "dur": 1.3
+ },
+ "c75ee16f736b": {
+  "who": [
+   "V",
+   "K"
+  ],
+  "lines": [
+   {
+    "shot": "09",
+    "ev": 0,
+    "who": "V",
+    "text": "He good?",
+    "say": "He good?",
+    "start": 0.0,
+    "end": 0.46,
+    "missing": false
+   },
+   {
+    "shot": "09",
+    "ev": 1,
+    "who": "K",
+    "text": "He's testing the floor.",
+    "say": "He's testing the floor.",
+    "start": 0.66,
+    "end": 1.76,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "he good he's testing the floor",
+  "dur": 1.889
+ },
+ "58d72baa23ae": {
+  "who": [
+   "V"
+  ],
+  "lines": [
+   {
+    "shot": "09",
+    "ev": 3,
+    "who": "V",
+    "text": "...respect.",
+    "say": "respect.",
+    "start": 0.0,
+    "end": 0.74,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "respect",
+  "dur": 1.04
+ },
+ "5933284bf233": {
+  "who": [
+   "R",
+   "K"
+  ],
+  "lines": [
+   {
+    "shot": "13",
+    "ev": 0,
+    "who": "R",
+    "text": "Ron. Ron's Mattress Kingdom.",
+    "say": "Ron. Ron's Mattress Kingdom.",
+    "start": 0.0,
+    "end": 2.12,
+    "missing": false
+   },
+   {
+    "shot": "13",
+    "ev": 2,
+    "who": "R",
+    "text": "You've seen the commercial.",
+    "say": "You've seen the commercial.",
+    "start": 2.44,
+    "end": 3.36,
+    "missing": false
+   },
+   {
+    "shot": "14",
+    "ev": 0,
+    "who": "K",
+    "text": "No.",
+    "say": "No.",
+    "start": 3.6,
+    "end": 3.952,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "ron ron's mattress kingdom you've seen the commercial no",
+  "dur": 3.952
+ },
+ "859dcdbfde8b": {
+  "who": [
+   "W",
+   "R"
+  ],
+  "lines": [
+   {
+    "shot": "14",
+    "ev": 1,
+    "who": "W",
+    "text": "Yeah.",
+    "say": "Yeah.",
+    "start": 0.0,
+    "end": 0.32,
+    "missing": false
+   },
+   {
+    "shot": "14",
+    "ev": 3,
+    "who": "W",
+    "text": "Never seen it. Just felt like saying yeah.",
+    "say": "Never seen it. Just felt like saying yeah.",
+    "start": 0.42,
+    "end": 2.24,
+    "missing": false
+   },
+   {
+    "shot": "15",
+    "ev": 0,
+    "who": "R",
+    "text": "Nineteen ninety-six. One commercial. Line out the door.",
+    "say": "Nineteen ninety-six. One commercial. Line out the door.",
+    "start": 2.58,
+    "end": 5.56,
+    "missing": false
+   },
+   {
+    "shot": "15",
+    "ev": 2,
+    "who": "R",
+    "text": "Then nothing. For twenty-eight years.",
+    "say": "Then nothing. For twenty-eight years.",
+    "start": 5.84,
+    "end": 8.28,
+    "missing": false
+   }
+  ],
+  "score": 0.889,
+  "heard": "yeah never seen it just felt like saying yeah 1996 one commercial line out the door then nothing for 28 years",
+  "dur": 8.492
+ },
+ "a7a5e88ae300": {
+  "who": [
+   "K",
+   "R"
+  ],
+  "lines": [
+   {
+    "shot": "16",
+    "ev": 0,
+    "who": "K",
+    "text": "Nothing nothing?",
+    "say": "Nothing nothing?",
+    "start": 0.0,
+    "end": 0.76,
+    "missing": false
+   },
+   {
+    "shot": "17",
+    "ev": 0,
+    "who": "R",
+    "text": "Sold a futon in two thousand nine.",
+    "say": "Sold a futon in two thousand nine.",
+    "start": 0.58,
+    "end": 3.38,
+    "missing": false
+   },
+   {
+    "shot": "17",
+    "ev": 2,
+    "who": "R",
+    "text": "He brought it back.",
+    "say": "He brought it back.",
+    "start": 3.78,
+    "end": 4.96,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "nothing nothing sold a futon in two thousand nine he brought it back",
+  "dur": 5.092
+ },
+ "625ff065788f": {
+  "who": [
+   "R",
+   "K"
+  ],
+  "lines": [
+   {
+    "shot": "19",
+    "ev": 0,
+    "who": "R",
+    "text": "Everybody remembers the line.",
+    "say": "Everybody remembers the line.",
+    "start": 0.0,
+    "end": 3.34,
+    "missing": false
+   },
+   {
+    "shot": "19",
+    "ev": 1,
+    "who": "K",
+    "text": "What line.",
+    "say": "What line.",
+    "start": 3.84,
+    "end": 4.84,
+    "missing": false
+   },
+   {
+    "shot": "19",
+    "ev": 3,
+    "who": "R",
+    "text": "RON'S GOT YOU COVERED.",
+    "say": "Ron's got you covered!",
+    "start": 6.9,
+    "end": 8.391,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "everybody remembers the line what line ron's got you covered",
+  "dur": 8.391
+ },
+ "ac4629d9cfc1": {
+  "who": [
+   "W",
+   "R"
+  ],
+  "lines": [
+   {
+    "shot": "20",
+    "ev": 0,
+    "who": "W",
+    "text": "...that's hard.",
+    "say": "That's hard, bro.",
+    "start": 0.0,
+    "end": 0.84,
+    "missing": false
+   },
+   {
+    "shot": "21",
+    "ev": 0,
+    "who": "R",
+    "text": "I never said it.",
+    "say": "I never said it.",
+    "start": 0.84,
+    "end": 2.38,
+    "missing": false
+   },
+   {
+    "shot": "21",
+    "ev": 2,
+    "who": "R",
+    "text": "A kid in the back said it. Everybody quotes the kid.",
+    "say": "A kid in the back said it. Everybody quotes the kid.",
+    "start": 2.58,
+    "end": 7.44,
+    "missing": false
+   },
+   {
+    "shot": "21",
+    "ev": 4,
+    "who": "R",
+    "text": "I've been trying to say it right for twenty-eight years.",
+    "say": "I've been trying to say it right for twenty-eight years.",
+    "start": 7.68,
+    "end": 9.96,
+    "missing": false
+   }
+  ],
+  "score": 0.947,
+  "heard": "that's hard bro i never said it a kid in the back said it everybody quotes the kid i've been trying to say it right for 28 years",
+  "dur": 10.189
+ },
+ "d429ee001f8a": {
+  "who": [
+   "K",
+   "R"
+  ],
+  "lines": [
+   {
+    "shot": "22",
+    "ev": 0,
+    "who": "K",
+    "text": "So u want the website to say it right.",
+    "say": "So you want the website to say it right.",
+    "start": 0.0,
+    "end": 1.44,
+    "missing": false
+   },
+   {
+    "shot": "23",
+    "ev": 0,
+    "who": "R",
+    "text": "I want ME to say it right.",
+    "say": "I want me to say it right.",
+    "start": 1.56,
+    "end": 3.84,
+    "missing": false
+   },
+   {
+    "shot": "23",
+    "ev": 2,
+    "who": "R",
+    "text": "Once.",
+    "say": "Once.",
+    "start": 3.66,
+    "end": 4.72,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "so you want the website to say it right i want me to say it right once",
+  "dur": 5.02
+ },
+ "ac6c6dd12eae": {
+  "who": [
+   "W",
+   "R"
+  ],
+  "lines": [
+   {
+    "shot": "24",
+    "ev": 0,
+    "who": "W",
+    "text": "Bet.",
+    "say": "Bet.",
+    "start": 0.0,
+    "end": 0.34,
+    "missing": false
+   },
+   {
+    "shot": "24",
+    "ev": 2,
+    "who": "R",
+    "text": "Don't tape over it.",
+    "say": "Don't tape over it.",
+    "start": 0.74,
+    "end": 1.822,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "bet don't tape over it",
+  "dur": 1.822
+ },
+ "0425395becf3": {
+  "who": [
+   "K",
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "25",
+    "ev": 0,
+    "who": "K",
+    "text": "We're not gonna tape over it.",
+    "say": "We're not gonna tape over it.",
+    "start": 0.0,
+    "end": 1.2,
+    "missing": false
+   },
+   {
+    "shot": "25",
+    "ev": 1,
+    "who": "W",
+    "text": "One time I taped over my cousin's wedding. With the Super Bowl.",
+    "say": "One time I taped over my cousin's wedding. With the Super Bowl.",
+    "start": 1.14,
+    "end": 4.32,
+    "missing": false
+   },
+   {
+    "shot": "25",
+    "ev": 2,
+    "who": "W",
+    "text": "They still watch it every year.",
+    "say": "They still watch it every year.",
+    "start": 4.26,
+    "end": 5.72,
+    "missing": false
+   },
+   {
+    "shot": "25",
+    "ev": 3,
+    "who": "K",
+    "text": "...the wedding?",
+    "say": "the wedding?",
+    "start": 5.74,
+    "end": 6.16,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "we're not going tape over it one time i taped over my cousin's wedding with the super bowl they still watch it every year the wedding",
+  "dur": 6.229
+ },
+ "35b1073ef883": {
+  "who": [
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "25",
+    "ev": 4,
+    "who": "W",
+    "text": "The Super Bowl. They're divorced.",
+    "say": "The Super Bowl. They're divorced.",
+    "start": 0.0,
+    "end": 1.74,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "the super bowl they're divorced",
+  "dur": 2.04
+ },
+ "207a4886ebdd": {
+  "who": [
+   "K",
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "27",
+    "ev": 0,
+    "who": "K",
+    "text": "Rules. Don't touch nothing. Don't talk to nobody. Back before the...",
+    "say": "Rules. Don't touch nothing. Don't talk to nobody. Back before the.",
+    "start": 0.0,
+    "end": 3.44,
+    "missing": false
+   },
+   {
+    "shot": "27",
+    "ev": 1,
+    "who": "W",
+    "text": "Commercial break.",
+    "say": "Commercial break.",
+    "start": 3.26,
+    "end": 4.3,
+    "missing": false
+   },
+   {
+    "shot": "27",
+    "ev": 3,
+    "who": "K",
+    "text": "...yeah.",
+    "say": "yeah.",
+    "start": 4.52,
+    "end": 4.784,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "rules don't touch nothing don't talk to nobody back before the commercial break yeah",
+  "dur": 4.784
+ },
+ "3d48fb542b47": {
+  "who": [
+   "W",
+   "K"
+  ],
+  "lines": [
+   {
+    "shot": "30",
+    "ev": 0,
+    "who": "W",
+    "text": "He's got hang time.",
+    "say": "He's got hang time.",
+    "start": 0.0,
+    "end": 0.92,
+    "missing": false
+   },
+   {
+    "shot": "30",
+    "ev": 1,
+    "who": "K",
+    "text": "Don't.",
+    "say": "Don't.",
+    "start": 1.02,
+    "end": 1.58,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "he's got hang time don't",
+  "dur": 1.644
+ },
+ "83962d81cfe6": {
+  "who": [
+   "K",
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "31",
+    "ev": 1,
+    "who": "K",
+    "text": "WHY would u do that.",
+    "say": "Why would you do that?!",
+    "start": 0.0,
+    "end": 1.36,
+    "missing": false
+   },
+   {
+    "shot": "31",
+    "ev": 2,
+    "who": "W",
+    "text": "He's not gonna remember.",
+    "say": "He's not gonna remember.",
+    "start": 1.78,
+    "end": 2.86,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "why would you do that he's not going remember",
+  "dur": 2.956
+ },
+ "41e27544ae8e": {
+  "who": [
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "33",
+    "ev": 0,
+    "who": "W",
+    "text": "Oh this one's elite.",
+    "say": "Oh this one's elite.",
+    "start": 0.0,
+    "end": 1.06,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "oh this one's elite",
+  "dur": 1.231
+ },
+ "a79b21cbb920": {
+  "who": [
+   "D",
+   "G"
+  ],
+  "lines": [
+   {
+    "shot": "34",
+    "ev": 0,
+    "who": "D",
+    "text": "Who's the guy on the mattress?",
+    "say": "Who's the guy on the mattress?",
+    "start": 0.0,
+    "end": 0.94,
+    "missing": false
+   },
+   {
+    "shot": "35",
+    "ev": 0,
+    "who": "G",
+    "text": "He's been here the whole time.",
+    "say": "He's been here the whole time.",
+    "start": 1.38,
+    "end": 2.48,
+    "missing": false
+   },
+   {
+    "shot": "36",
+    "ev": 0,
+    "who": "D",
+    "text": "Love it. Keep him.",
+    "say": "Love it. Keep him.",
+    "start": 2.6,
+    "end": 3.66,
+    "missing": false
+   }
+  ],
+  "score": 0.938,
+  "heard": "who's the guy in the mattress he's been here the whole time love it keep him",
+  "dur": 3.676
+ },
+ "2d2bdfc26955": {
+  "who": [
+   "K",
+   "C"
+  ],
+  "lines": [
+   {
+    "shot": "38",
+    "ev": 0,
+    "who": "K",
+    "text": "Yo. Little man. When he jumps, don't say nothing.",
+    "say": "Yo. Little man. When he jumps, don't say nothing.",
+    "start": 0.0,
+    "end": 2.9,
+    "missing": false
+   },
+   {
+    "shot": "38",
+    "ev": 1,
+    "who": "C",
+    "text": "I'm a girl.",
+    "say": "I'm a girl.",
+    "start": 3.16,
+    "end": 3.82,
+    "missing": false
+   },
+   {
+    "shot": "38",
+    "ev": 2,
+    "who": "K",
+    "text": "...little girl. Don't say nothing.",
+    "say": "little girl. Don't say nothing.",
+    "start": 4.04,
+    "end": 5.48,
+    "missing": false
+   },
+   {
+    "shot": "38",
+    "ev": 3,
+    "who": "C",
+    "text": "Why.",
+    "say": "Why.",
+    "start": 5.5,
+    "end": 5.92,
+    "missing": false
+   },
+   {
+    "shot": "38",
+    "ev": 4,
+    "who": "K",
+    "text": "So he can say it.",
+    "say": "So he can say it.",
+    "start": 6.22,
+    "end": 7.16,
+    "missing": false
+   },
+   {
+    "shot": "38",
+    "ev": 5,
+    "who": "C",
+    "text": "He can't say it.",
+    "say": "He can't say it.",
+    "start": 7.12,
+    "end": 7.709,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "yo little man when he jumps don't say nothing i'm a girl little girl don't say nothing why so he can say it he can't say it",
+  "dur": 7.709
+ },
+ "d1aca0748eb8": {
+  "who": [
+   "K",
+   "C"
+  ],
+  "lines": [
+   {
+    "shot": "38",
+    "ev": 6,
+    "who": "K",
+    "text": "Yeah he can.",
+    "say": "Yeah he can.",
+    "start": 0.0,
+    "end": 0.66,
+    "missing": false
+   },
+   {
+    "shot": "38",
+    "ev": 7,
+    "who": "C",
+    "text": "Have you heard him?",
+    "say": "Have you heard him?",
+    "start": 0.78,
+    "end": 1.52,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "yeah he can have you heard him",
+  "dur": 1.537
+ },
+ "03433e8e1e25": {
+  "who": [
+   "K",
+   "D"
+  ],
+  "lines": [
+   {
+    "shot": "38",
+    "ev": 9,
+    "who": "K",
+    "text": "...yeah.",
+    "say": "yeah.",
+    "start": 0.0,
+    "end": 0.82,
+    "missing": false
+   },
+   {
+    "shot": "39",
+    "ev": 0,
+    "who": "D",
+    "text": "And... ACTION!",
+    "say": "And, action!",
+    "start": 1.3,
+    "end": 2.62,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "yeah and action",
+  "dur": 2.92
+ },
+ "11242567a8fc": {
+  "who": [
+   "Y"
+  ],
+  "lines": [
+   {
+    "shot": "40",
+    "ev": 3,
+    "who": "Y",
+    "text": "RON'S GOT YOU... uh...",
+    "say": "Ron's got you, uh.",
+    "start": 1.9,
+    "end": 3.28,
+    "missing": false
+   },
+   {
+    "shot": "40",
+    "ev": 5,
+    "who": "Y",
+    "text": "...on the... bed.",
+    "say": "on the, bed.",
+    "start": 3.1,
+    "end": 5.54,
+    "missing": false
+   }
+  ],
+  "score": 0.923,
+  "heard": "ron's got you on the bed",
+  "dur": 5.84
+ },
+ "7b053e8bcf78": {
+  "who": [
+   "G",
+   "D"
+  ],
+  "lines": [
+   {
+    "shot": "42",
+    "ev": 0,
+    "who": "G",
+    "text": "...covered.",
+    "say": "covered.",
+    "start": 0.0,
+    "end": 0.48,
+    "missing": false
+   },
+   {
+    "shot": "43",
+    "ev": 1,
+    "who": "D",
+    "text": "THAT'S THE ONE!",
+    "say": "That's the one!",
+    "start": 0.78,
+    "end": 1.84,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "covered that's the one",
+  "dur": 2.14
+ },
+ "0a342139f656": {
+  "who": [
+   "W",
+   "K"
+  ],
+  "lines": [
+   {
+    "shot": "44",
+    "ev": 0,
+    "who": "W",
+    "text": "Commercial break.",
+    "say": "Commercial break.",
+    "start": 0.0,
+    "end": 0.82,
+    "missing": false
+   },
+   {
+    "shot": "44",
+    "ev": 1,
+    "who": "K",
+    "text": "There's always a commercial break.",
+    "say": "There's always a commercial break.",
+    "start": 1.04,
+    "end": 2.537,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "commercial break there's always a commercial break",
+  "dur": 2.537
+ },
+ "0418c0b3d7f6": {
+  "who": [
+   "K",
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "47",
+    "ev": 0,
+    "who": "K",
+    "text": "We're in it.",
+    "say": "We're in it.",
+    "start": 0.0,
+    "end": 0.68,
+    "missing": false
+   },
+   {
+    "shot": "47",
+    "ev": 1,
+    "who": "W",
+    "text": "Again.",
+    "say": "Again.",
+    "start": 0.64,
+    "end": 1.08,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "we're in it again",
+  "dur": 1.38
+ },
+ "d3cc1927ea5b": {
+  "who": [
+   "K",
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "47",
+    "ev": 2,
+    "who": "K",
+    "text": "So what did we learn.",
+    "say": "So what did we learn.",
+    "start": 0.0,
+    "end": 1.08,
+    "missing": false
+   },
+   {
+    "shot": "47",
+    "ev": 3,
+    "who": "W",
+    "text": "Mattresses are free if u lie down fast.",
+    "say": "Mattresses are free if you lie down fast.",
+    "start": 1.28,
+    "end": 3.24,
+    "missing": false
+   },
+   {
+    "shot": "47",
+    "ev": 4,
+    "who": "K",
+    "text": "Yah but ur timing has to be elite.",
+    "say": "Yeah but your timing has to be elite.",
+    "start": 3.38,
+    "end": 4.98,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "so what did we learn mattresses are free if you lie down fast yeah but your timing has to be elite",
+  "dur": 5.089
+ },
+ "8b7b5821bf77": {
+  "who": [
+   "R"
+  ],
+  "lines": [
+   {
+    "shot": "49",
+    "ev": 0,
+    "who": "R",
+    "text": "People keep quoting the boom guy.",
+    "say": "People keep quoting the boom guy.",
+    "start": 0.0,
+    "end": 1.54,
+    "missing": false
+   },
+   {
+    "shot": "49",
+    "ev": 2,
+    "who": "R",
+    "text": "At the gas station. At my son's graduation.",
+    "say": "At the gas station. At my son's graduation.",
+    "start": 1.36,
+    "end": 4.42,
+    "missing": false
+   },
+   {
+    "shot": "49",
+    "ev": 4,
+    "who": "R",
+    "text": "His name is Dale.",
+    "say": "His name is Dale.",
+    "start": 4.48,
+    "end": 5.28,
+    "missing": false
+   },
+   {
+    "shot": "49",
+    "ev": 6,
+    "who": "R",
+    "text": "Dale has a podcast now.",
+    "say": "Dale has a podcast now.",
+    "start": 5.38,
+    "end": 6.65,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "people keep quoting the boom guy at the gas station at my son's graduation his name is dale dale has a podcast now",
+  "dur": 6.65
+ },
+ "1ee97867afee": {
+  "who": [
+   "R"
+  ],
+  "lines": [
+   {
+    "shot": "50",
+    "ev": 0,
+    "who": "R",
+    "text": "I don't need to say it right.",
+    "say": "I don't need to say it right.",
+    "start": 0.0,
+    "end": 1.42,
+    "missing": false
+   },
+   {
+    "shot": "50",
+    "ev": 2,
+    "who": "R",
+    "text": "I just want people to lie down.",
+    "say": "I just want people to lie down.",
+    "start": 1.54,
+    "end": 3.5,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "i don't need to say it right i just want people to lie down",
+  "dur": 3.735
+ },
+ "3c5da9e1af88": {
+  "who": [
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "51",
+    "ev": 0,
+    "who": "W",
+    "text": "So... website?",
+    "say": "So, website?",
+    "start": 0.0,
+    "end": 1.2,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "so website",
+  "dur": 1.391
+ },
+ "b5533ceb7bdc": {
+  "who": [
+   "K",
+   "R"
+  ],
+  "lines": [
+   {
+    "shot": "52",
+    "ev": 0,
+    "who": "K",
+    "text": "Put the address. And 'lie down for free.'",
+    "say": "Put the address. And 'lie down for free.'",
+    "start": 0.0,
+    "end": 2.62,
+    "missing": false
+   },
+   {
+    "shot": "53",
+    "ev": 0,
+    "who": "R",
+    "text": "...that's it?",
+    "say": "that's it?",
+    "start": 3.06,
+    "end": 3.48,
+    "missing": false
+   },
+   {
+    "shot": "53",
+    "ev": 1,
+    "who": "K",
+    "text": "That's it.",
+    "say": "That's it.",
+    "start": 3.46,
+    "end": 3.98,
+    "missing": false
+   }
+  ],
+  "score": 0.88,
+  "heard": "put the address and lie down for free that's it that's it",
+  "dur": 4.28
+ },
+ "90b0f8370c90": {
+  "who": [
+   "R",
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "55",
+    "ev": 1,
+    "who": "R",
+    "text": "...it's good floor.",
+    "say": "it's good floor.",
+    "start": 0.0,
+    "end": 1.0,
+    "missing": false
+   },
+   {
+    "shot": "55",
+    "ev": 2,
+    "who": "W",
+    "text": "Lumbar.",
+    "say": "Lumbar.",
+    "start": 1.48,
+    "end": 2.12,
+    "missing": false
+   },
+   {
+    "shot": "55",
+    "ev": 3,
+    "who": "R",
+    "text": "Lumbar.",
+    "say": "Lumbar.",
+    "start": 2.36,
+    "end": 2.896,
+    "missing": false
+   }
+  ],
+  "score": 0.909,
+  "heard": "it's a good floor lumbar lumbar",
+  "dur": 2.896
+ },
+ "3a507b3152f6": {
+  "who": [
+   "K",
+   "W"
+  ],
+  "lines": [
+   {
+    "shot": "56",
+    "ev": 0,
+    "who": "K",
+    "text": "How did we do that.",
+    "say": "How did we do that.",
+    "start": 0.0,
+    "end": 1.42,
+    "missing": false
+   },
+   {
+    "shot": "56",
+    "ev": 1,
+    "who": "W",
+    "text": "It's all in the mind, bro.",
+    "say": "It's all in the mind, bro.",
+    "start": 1.52,
+    "end": 3.02,
+    "missing": false
+   },
+   {
+    "shot": "56",
+    "ev": 3,
+    "who": "K",
+    "text": "...yeah. Yeah, it is.",
+    "say": "yeah. Yeah, it is.",
+    "start": 3.32,
+    "end": 4.32,
+    "missing": false
+   }
+  ],
+  "score": 1.0,
+  "heard": "how did we do that it's all in the mind bro yeah yeah it is",
+  "dur": 4.333
+ }
+}

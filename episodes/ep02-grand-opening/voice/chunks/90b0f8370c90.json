@@ -1,0 +1,41 @@
+{
+ "who": [
+  "R",
+  "W"
+ ],
+ "lines": [
+  {
+   "shot": "55",
+   "ev": 1,
+   "who": "R",
+   "text": "...it's good floor.",
+   "say": "it's good floor.",
+   "start": 0.0,
+   "end": 1.0,
+   "missing": false
+  },
+  {
+   "shot": "55",
+   "ev": 2,
+   "who": "W",
+   "text": "Lumbar.",
+   "say": "Lumbar.",
+   "start": 1.48,
+   "end": 2.12,
+   "missing": false
+  },
+  {
+   "shot": "55",
+   "ev": 3,
+   "who": "R",
+   "text": "Lumbar.",
+   "say": "Lumbar.",
+   "start": 2.36,
+   "end": 2.896,
+   "missing": false
+  }
+ ],
+ "score": 0.909,
+ "heard": "it's a good floor lumbar lumbar",
+ "dur": 2.896
+}

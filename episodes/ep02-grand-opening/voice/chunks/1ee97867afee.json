@@ -1,0 +1,30 @@
+{
+ "who": [
+  "R"
+ ],
+ "lines": [
+  {
+   "shot": "50",
+   "ev": 0,
+   "who": "R",
+   "text": "I don't need to say it right.",
+   "say": "I don't need to say it right.",
+   "start": 0.0,
+   "end": 1.42,
+   "missing": false
+  },
+  {
+   "shot": "50",
+   "ev": 2,
+   "who": "R",
+   "text": "I just want people to lie down.",
+   "say": "I just want people to lie down.",
+   "start": 1.54,
+   "end": 3.5,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "i don't need to say it right i just want people to lie down",
+ "dur": 3.735
+}

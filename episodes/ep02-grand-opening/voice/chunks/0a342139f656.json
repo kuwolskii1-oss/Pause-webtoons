@@ -1,0 +1,31 @@
+{
+ "who": [
+  "W",
+  "K"
+ ],
+ "lines": [
+  {
+   "shot": "44",
+   "ev": 0,
+   "who": "W",
+   "text": "Commercial break.",
+   "say": "Commercial break.",
+   "start": 0.0,
+   "end": 0.82,
+   "missing": false
+  },
+  {
+   "shot": "44",
+   "ev": 1,
+   "who": "K",
+   "text": "There's always a commercial break.",
+   "say": "There's always a commercial break.",
+   "start": 1.04,
+   "end": 2.537,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "commercial break there's always a commercial break",
+ "dur": 2.537
+}

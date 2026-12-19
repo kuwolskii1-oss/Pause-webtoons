@@ -1,0 +1,41 @@
+{
+ "who": [
+  "R",
+  "K"
+ ],
+ "lines": [
+  {
+   "shot": "19",
+   "ev": 0,
+   "who": "R",
+   "text": "Everybody remembers the line.",
+   "say": "Everybody remembers the line.",
+   "start": 0.0,
+   "end": 3.34,
+   "missing": false
+  },
+  {
+   "shot": "19",
+   "ev": 1,
+   "who": "K",
+   "text": "What line.",
+   "say": "What line.",
+   "start": 3.84,
+   "end": 4.84,
+   "missing": false
+  },
+  {
+   "shot": "19",
+   "ev": 3,
+   "who": "R",
+   "text": "RON'S GOT YOU COVERED.",
+   "say": "Ron's got you covered!",
+   "start": 6.9,
+   "end": 8.391,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "everybody remembers the line what line ron's got you covered",
+ "dur": 8.391
+}

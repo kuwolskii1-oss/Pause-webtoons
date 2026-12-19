@@ -1,0 +1,71 @@
+{
+ "who": [
+  "K",
+  "C"
+ ],
+ "lines": [
+  {
+   "shot": "38",
+   "ev": 0,
+   "who": "K",
+   "text": "Yo. Little man. When he jumps, don't say nothing.",
+   "say": "Yo. Little man. When he jumps, don't say nothing.",
+   "start": 0.0,
+   "end": 2.9,
+   "missing": false
+  },
+  {
+   "shot": "38",
+   "ev": 1,
+   "who": "C",
+   "text": "I'm a girl.",
+   "say": "I'm a girl.",
+   "start": 3.16,
+   "end": 3.82,
+   "missing": false
+  },
+  {
+   "shot": "38",
+   "ev": 2,
+   "who": "K",
+   "text": "...little girl. Don't say nothing.",
+   "say": "little girl. Don't say nothing.",
+   "start": 4.04,
+   "end": 5.48,
+   "missing": false
+  },
+  {
+   "shot": "38",
+   "ev": 3,
+   "who": "C",
+   "text": "Why.",
+   "say": "Why.",
+   "start": 5.5,
+   "end": 5.92,
+   "missing": false
+  },
+  {
+   "shot": "38",
+   "ev": 4,
+   "who": "K",
+   "text": "So he can say it.",
+   "say": "So he can say it.",
+   "start": 6.22,
+   "end": 7.16,
+   "missing": false
+  },
+  {
+   "shot": "38",
+   "ev": 5,
+   "who": "C",
+   "text": "He can't say it.",
+   "say": "He can't say it.",
+   "start": 7.12,
+   "end": 7.709,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "yo little man when he jumps don't say nothing i'm a girl little girl don't say nothing why so he can say it he can't say it",
+ "dur": 7.709
+}

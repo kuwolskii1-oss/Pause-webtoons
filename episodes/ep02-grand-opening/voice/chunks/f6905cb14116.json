@@ -1,0 +1,51 @@
+{
+ "who": [
+  "K",
+  "W"
+ ],
+ "lines": [
+  {
+   "shot": "02",
+   "ev": 0,
+   "who": "K",
+   "text": "...u good?",
+   "say": "You good?",
+   "start": 0.0,
+   "end": 0.4,
+   "missing": false
+  },
+  {
+   "shot": "03",
+   "ev": 0,
+   "who": "W",
+   "text": "Testing the floor.",
+   "say": "Testing the floor.",
+   "start": 0.94,
+   "end": 1.54,
+   "missing": false
+  },
+  {
+   "shot": "04",
+   "ev": 0,
+   "who": "K",
+   "text": "For what.",
+   "say": "For what.",
+   "start": 1.66,
+   "end": 2.06,
+   "missing": false
+  },
+  {
+   "shot": "05",
+   "ev": 0,
+   "who": "W",
+   "text": "Lumbar.",
+   "say": "Lumbar.",
+   "start": 2.12,
+   "end": 2.68,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "you good testing the floor for what lumbar",
+ "dur": 2.98
+}

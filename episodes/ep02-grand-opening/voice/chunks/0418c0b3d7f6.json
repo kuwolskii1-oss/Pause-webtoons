@@ -1,0 +1,31 @@
+{
+ "who": [
+  "K",
+  "W"
+ ],
+ "lines": [
+  {
+   "shot": "47",
+   "ev": 0,
+   "who": "K",
+   "text": "We're in it.",
+   "say": "We're in it.",
+   "start": 0.0,
+   "end": 0.68,
+   "missing": false
+  },
+  {
+   "shot": "47",
+   "ev": 1,
+   "who": "W",
+   "text": "Again.",
+   "say": "Again.",
+   "start": 0.64,
+   "end": 1.08,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "we're in it again",
+ "dur": 1.38
+}

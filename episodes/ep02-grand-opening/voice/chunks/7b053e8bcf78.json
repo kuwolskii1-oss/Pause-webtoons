@@ -1,0 +1,31 @@
+{
+ "who": [
+  "G",
+  "D"
+ ],
+ "lines": [
+  {
+   "shot": "42",
+   "ev": 0,
+   "who": "G",
+   "text": "...covered.",
+   "say": "covered.",
+   "start": 0.0,
+   "end": 0.48,
+   "missing": false
+  },
+  {
+   "shot": "43",
+   "ev": 1,
+   "who": "D",
+   "text": "THAT'S THE ONE!",
+   "say": "That's the one!",
+   "start": 0.78,
+   "end": 1.84,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "covered that's the one",
+ "dur": 2.14
+}

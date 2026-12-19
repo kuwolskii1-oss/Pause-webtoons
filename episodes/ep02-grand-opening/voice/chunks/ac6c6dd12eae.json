@@ -1,0 +1,31 @@
+{
+ "who": [
+  "W",
+  "R"
+ ],
+ "lines": [
+  {
+   "shot": "24",
+   "ev": 0,
+   "who": "W",
+   "text": "Bet.",
+   "say": "Bet.",
+   "start": 0.0,
+   "end": 0.34,
+   "missing": false
+  },
+  {
+   "shot": "24",
+   "ev": 2,
+   "who": "R",
+   "text": "Don't tape over it.",
+   "say": "Don't tape over it.",
+   "start": 0.74,
+   "end": 1.822,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "bet don't tape over it",
+ "dur": 1.822
+}

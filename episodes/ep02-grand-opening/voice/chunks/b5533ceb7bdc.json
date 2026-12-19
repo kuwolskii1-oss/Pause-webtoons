@@ -1,0 +1,41 @@
+{
+ "who": [
+  "K",
+  "R"
+ ],
+ "lines": [
+  {
+   "shot": "52",
+   "ev": 0,
+   "who": "K",
+   "text": "Put the address. And 'lie down for free.'",
+   "say": "Put the address. And 'lie down for free.'",
+   "start": 0.0,
+   "end": 2.62,
+   "missing": false
+  },
+  {
+   "shot": "53",
+   "ev": 0,
+   "who": "R",
+   "text": "...that's it?",
+   "say": "that's it?",
+   "start": 3.06,
+   "end": 3.48,
+   "missing": false
+  },
+  {
+   "shot": "53",
+   "ev": 1,
+   "who": "K",
+   "text": "That's it.",
+   "say": "That's it.",
+   "start": 3.46,
+   "end": 3.98,
+   "missing": false
+  }
+ ],
+ "score": 0.88,
+ "heard": "put the address and lie down for free that's it that's it",
+ "dur": 4.28
+}

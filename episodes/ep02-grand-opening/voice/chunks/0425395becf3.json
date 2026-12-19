@@ -1,0 +1,51 @@
+{
+ "who": [
+  "K",
+  "W"
+ ],
+ "lines": [
+  {
+   "shot": "25",
+   "ev": 0,
+   "who": "K",
+   "text": "We're not gonna tape over it.",
+   "say": "We're not gonna tape over it.",
+   "start": 0.0,
+   "end": 1.2,
+   "missing": false
+  },
+  {
+   "shot": "25",
+   "ev": 1,
+   "who": "W",
+   "text": "One time I taped over my cousin's wedding. With the Super Bowl.",
+   "say": "One time I taped over my cousin's wedding. With the Super Bowl.",
+   "start": 1.14,
+   "end": 4.32,
+   "missing": false
+  },
+  {
+   "shot": "25",
+   "ev": 2,
+   "who": "W",
+   "text": "They still watch it every year.",
+   "say": "They still watch it every year.",
+   "start": 4.26,
+   "end": 5.72,
+   "missing": false
+  },
+  {
+   "shot": "25",
+   "ev": 3,
+   "who": "K",
+   "text": "...the wedding?",
+   "say": "the wedding?",
+   "start": 5.74,
+   "end": 6.16,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "we're not going tape over it one time i taped over my cousin's wedding with the super bowl they still watch it every year the wedding",
+ "dur": 6.229
+}

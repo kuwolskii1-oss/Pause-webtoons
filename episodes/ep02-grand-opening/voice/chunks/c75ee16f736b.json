@@ -1,0 +1,31 @@
+{
+ "who": [
+  "V",
+  "K"
+ ],
+ "lines": [
+  {
+   "shot": "09",
+   "ev": 0,
+   "who": "V",
+   "text": "He good?",
+   "say": "He good?",
+   "start": 0.0,
+   "end": 0.46,
+   "missing": false
+  },
+  {
+   "shot": "09",
+   "ev": 1,
+   "who": "K",
+   "text": "He's testing the floor.",
+   "say": "He's testing the floor.",
+   "start": 0.66,
+   "end": 1.76,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "he good he's testing the floor",
+ "dur": 1.889
+}

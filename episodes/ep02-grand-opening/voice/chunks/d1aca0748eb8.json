@@ -1,0 +1,31 @@
+{
+ "who": [
+  "K",
+  "C"
+ ],
+ "lines": [
+  {
+   "shot": "38",
+   "ev": 6,
+   "who": "K",
+   "text": "Yeah he can.",
+   "say": "Yeah he can.",
+   "start": 0.0,
+   "end": 0.66,
+   "missing": false
+  },
+  {
+   "shot": "38",
+   "ev": 7,
+   "who": "C",
+   "text": "Have you heard him?",
+   "say": "Have you heard him?",
+   "start": 0.78,
+   "end": 1.52,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "yeah he can have you heard him",
+ "dur": 1.537
+}

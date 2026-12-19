@@ -1,0 +1,41 @@
+{
+ "who": [
+  "R",
+  "K"
+ ],
+ "lines": [
+  {
+   "shot": "13",
+   "ev": 0,
+   "who": "R",
+   "text": "Ron. Ron's Mattress Kingdom.",
+   "say": "Ron. Ron's Mattress Kingdom.",
+   "start": 0.0,
+   "end": 2.12,
+   "missing": false
+  },
+  {
+   "shot": "13",
+   "ev": 2,
+   "who": "R",
+   "text": "You've seen the commercial.",
+   "say": "You've seen the commercial.",
+   "start": 2.44,
+   "end": 3.36,
+   "missing": false
+  },
+  {
+   "shot": "14",
+   "ev": 0,
+   "who": "K",
+   "text": "No.",
+   "say": "No.",
+   "start": 3.6,
+   "end": 3.952,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "ron ron's mattress kingdom you've seen the commercial no",
+ "dur": 3.952
+}

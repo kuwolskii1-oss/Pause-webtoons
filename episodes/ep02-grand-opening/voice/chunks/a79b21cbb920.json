@@ -1,0 +1,41 @@
+{
+ "who": [
+  "D",
+  "G"
+ ],
+ "lines": [
+  {
+   "shot": "34",
+   "ev": 0,
+   "who": "D",
+   "text": "Who's the guy on the mattress?",
+   "say": "Who's the guy on the mattress?",
+   "start": 0.0,
+   "end": 0.94,
+   "missing": false
+  },
+  {
+   "shot": "35",
+   "ev": 0,
+   "who": "G",
+   "text": "He's been here the whole time.",
+   "say": "He's been here the whole time.",
+   "start": 1.38,
+   "end": 2.48,
+   "missing": false
+  },
+  {
+   "shot": "36",
+   "ev": 0,
+   "who": "D",
+   "text": "Love it. Keep him.",
+   "say": "Love it. Keep him.",
+   "start": 2.6,
+   "end": 3.66,
+   "missing": false
+  }
+ ],
+ "score": 0.938,
+ "heard": "who's the guy in the mattress he's been here the whole time love it keep him",
+ "dur": 3.676
+}

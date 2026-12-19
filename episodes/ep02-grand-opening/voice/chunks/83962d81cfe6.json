@@ -1,0 +1,31 @@
+{
+ "who": [
+  "K",
+  "W"
+ ],
+ "lines": [
+  {
+   "shot": "31",
+   "ev": 1,
+   "who": "K",
+   "text": "WHY would u do that.",
+   "say": "Why would you do that?!",
+   "start": 0.0,
+   "end": 1.36,
+   "missing": false
+  },
+  {
+   "shot": "31",
+   "ev": 2,
+   "who": "W",
+   "text": "He's not gonna remember.",
+   "say": "He's not gonna remember.",
+   "start": 1.78,
+   "end": 2.86,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "why would you do that he's not going remember",
+ "dur": 2.956
+}

@@ -1,0 +1,51 @@
+{
+ "who": [
+  "W",
+  "R"
+ ],
+ "lines": [
+  {
+   "shot": "20",
+   "ev": 0,
+   "who": "W",
+   "text": "...that's hard.",
+   "say": "that's hard.",
+   "start": 0.0,
+   "end": 0.42,
+   "missing": true
+  },
+  {
+   "shot": "21",
+   "ev": 0,
+   "who": "R",
+   "text": "I never said it.",
+   "say": "I never said it.",
+   "start": 0.0,
+   "end": 1.34,
+   "missing": false
+  },
+  {
+   "shot": "21",
+   "ev": 2,
+   "who": "R",
+   "text": "A kid in the back said it. Everybody quotes the kid.",
+   "say": "A kid in the back said it. Everybody quotes the kid.",
+   "start": 1.42,
+   "end": 4.66,
+   "missing": false
+  },
+  {
+   "shot": "21",
+   "ev": 4,
+   "who": "R",
+   "text": "I've been trying to say it right for twenty-eight years.",
+   "say": "I've been trying to say it right for twenty-eight years.",
+   "start": 4.86,
+   "end": 7.06,
+   "missing": false
+  }
+ ],
+ "score": 0.906,
+ "heard": "i never said it a kid in the back said it everybody quotes the kid i've been trying to say it right for 28 years",
+ "dur": 7.218
+}

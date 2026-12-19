@@ -41,6 +41,7 @@ def timeline():
     t = 0.0
     shots, lines, sfx, dlg = [], [], [], []
     placed = {}                    # chunk key -> absolute start
+    cut = {}                       # chunk key -> where the not-yet-placed audio starts (chunk time)
     for sid, scene, framing, desc, evs in SHOTS:
         s0 = None
         for ei, ev in enumerate(evs):
@@ -57,17 +58,27 @@ def timeline():
                 continue
             key, i, m, a = hit
             ln = m["lines"][i]
+            mega = ev[0] == "D" and scene == "1996"
             if key not in placed:              # a new take starts here
                 placed[key] = t - ln["start"]
-                dlg.append((placed[key], a, ev[0] == "D" and scene == "1996", key))
+                cut[key] = 0.0
             base = placed[key]
             st, en = base + ln["start"], base + ln["end"]
+            nxt = m["lines"][i + 1]["start"] if i + 1 < len(m["lines"]) else m["dur"]
             if s0 is None:
                 s0 = max(t if not shots else shots[-1]["end"], st - PRE)
             lines.append(dict(who=ev[0], text=ln["text"], start=round(st, 3), end=round(en, 3), shot=sid,
                               e=(ev[2] if len(ev) > 2 else {}).get("e")))
             gap = (ev[2] if len(ev) > 2 else {}).get("gap", 0.0)
             last_in_chunk = i == len(m["lines"]) - 1
+            # audio for this line: from the last cut to halfway into the silence before the next line
+            c1 = m["dur"] if last_in_chunk else (ln["end"] + nxt) / 2
+            if gap > 0 and not last_in_chunk:
+                dlg.append((base + cut[key], a[int(cut[key] * SR):int(c1 * SR)], mega, key))
+                cut[key] = c1
+                placed[key] = base + gap          # the rest of the take slides later by the gap
+            elif last_in_chunk:
+                dlg.append((base + cut[key], a[int(cut[key] * SR):int(c1 * SR)], mega, key))
             t = max(t, (base + m["dur"]) if last_in_chunk else en) + gap
         if s0 is None:
             s0 = t
@@ -85,6 +96,8 @@ def mix(shots, lines, sfx, dlg, total):
     n = int((total + 2) * SR)
     D = np.zeros(n, np.float32); A = np.zeros(n, np.float32)
     for st, a, mega, key in dlg:
+        if len(a) == 0:
+            continue
         if mega:
             a = sound.megaphone(a, SR) * 1.6
         a = a / (np.abs(a).max() + 1e-9) * .5

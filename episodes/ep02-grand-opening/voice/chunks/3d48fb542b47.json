@@ -1,0 +1,31 @@
+{
+ "who": [
+  "W",
+  "K"
+ ],
+ "lines": [
+  {
+   "shot": "30",
+   "ev": 0,
+   "who": "W",
+   "text": "He's got hang time.",
+   "say": "He's got hang time.",
+   "start": 0.0,
+   "end": 0.92,
+   "missing": false
+  },
+  {
+   "shot": "30",
+   "ev": 1,
+   "who": "K",
+   "text": "Don't.",
+   "say": "Don't.",
+   "start": 1.02,
+   "end": 1.58,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "he's got hang time don't",
+ "dur": 1.644
+}

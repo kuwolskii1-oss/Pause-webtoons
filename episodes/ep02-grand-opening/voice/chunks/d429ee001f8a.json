@@ -1,0 +1,41 @@
+{
+ "who": [
+  "K",
+  "R"
+ ],
+ "lines": [
+  {
+   "shot": "22",
+   "ev": 0,
+   "who": "K",
+   "text": "So u want the website to say it right.",
+   "say": "So you want the website to say it right.",
+   "start": 0.0,
+   "end": 1.44,
+   "missing": false
+  },
+  {
+   "shot": "23",
+   "ev": 0,
+   "who": "R",
+   "text": "I want ME to say it right.",
+   "say": "I want me to say it right.",
+   "start": 1.56,
+   "end": 3.84,
+   "missing": false
+  },
+  {
+   "shot": "23",
+   "ev": 2,
+   "who": "R",
+   "text": "Once.",
+   "say": "Once.",
+   "start": 3.66,
+   "end": 4.72,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "so you want the website to say it right i want me to say it right once",
+ "dur": 5.02
+}

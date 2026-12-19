@@ -1,0 +1,41 @@
+{
+ "who": [
+  "K",
+  "W"
+ ],
+ "lines": [
+  {
+   "shot": "27",
+   "ev": 0,
+   "who": "K",
+   "text": "Rules. Don't touch nothing. Don't talk to nobody. Back before the...",
+   "say": "Rules. Don't touch nothing. Don't talk to nobody. Back before the.",
+   "start": 0.0,
+   "end": 3.44,
+   "missing": false
+  },
+  {
+   "shot": "27",
+   "ev": 1,
+   "who": "W",
+   "text": "Commercial break.",
+   "say": "Commercial break.",
+   "start": 3.26,
+   "end": 4.3,
+   "missing": false
+  },
+  {
+   "shot": "27",
+   "ev": 3,
+   "who": "K",
+   "text": "...yeah.",
+   "say": "yeah.",
+   "start": 4.52,
+   "end": 4.784,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "rules don't touch nothing don't talk to nobody back before the commercial break yeah",
+ "dur": 4.784
+}

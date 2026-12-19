@@ -1,0 +1,41 @@
+{
+ "who": [
+  "K",
+  "R"
+ ],
+ "lines": [
+  {
+   "shot": "16",
+   "ev": 0,
+   "who": "K",
+   "text": "Nothing nothing?",
+   "say": "Nothing nothing?",
+   "start": 0.0,
+   "end": 0.76,
+   "missing": false
+  },
+  {
+   "shot": "17",
+   "ev": 0,
+   "who": "R",
+   "text": "Sold a futon in two thousand nine.",
+   "say": "Sold a futon in two thousand nine.",
+   "start": 0.58,
+   "end": 3.38,
+   "missing": false
+  },
+  {
+   "shot": "17",
+   "ev": 2,
+   "who": "R",
+   "text": "He brought it back.",
+   "say": "He brought it back.",
+   "start": 3.78,
+   "end": 4.96,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "nothing nothing sold a futon in two thousand nine he brought it back",
+ "dur": 5.092
+}

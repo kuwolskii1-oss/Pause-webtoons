@@ -67,10 +67,12 @@ def make_refs():
             a, sr = sf.read(os.path.join(REFS, "raw_" + v + ".wav"), dtype="float32")
         segs, _ = asr.transcribe(resample_poly(a, 16000, sr).astype(np.float32), word_timestamps=True)
         ws = [w for s in segs for w in s.words]
-        end = 0
-        for i, w in enumerate(ws):                      # whole words, up to ~4.5 s
-            if w.end <= 4.6:
+        end = None
+        for i, w in enumerate(ws):                      # end on a full sentence, up to ~6 s
+            if w.end <= 6.0 and w.word.strip()[-1:] in ".?!":
                 end = i
+        if end is None:
+            end = max(i for i, w in enumerate(ws) if w.end <= 6.0)
         cut = ws[end].end + .06
         clip = resample_poly(a[:int(cut * sr)], 44100, sr).astype(np.float32)
         sf.write(os.path.join(REFS, v + ".wav"), clip, 44100)
@@ -147,7 +149,13 @@ def take(chunk, refs, seed):
         a, _ = sf.read(os.path.join(REFS, r + ".wav"), dtype="float32")
         prompt_audio += [a, np.zeros(int(.25 * 44100), np.float32)]
         prompt_text.append(f"{tag[w]} {refs[r]}")
-    text = " ".join(prompt_text) + " " + " ".join(f"{tag[l['who']]} {l['say']}" for l in chunk["lines"])
+    body, prev = [], None
+    for l in chunk["lines"]:                          # Dia wants speakers to alternate: merge runs
+        body.append(l["say"] if l["who"] == prev else f"{tag[l['who']]} {l['say']}")
+        prev = l["who"]
+    other = [w for w in tag if w != prev]
+    close = f" {tag[other[0]]}" if other else ""      # ending on the next speaker's tag stops early cut-offs
+    text = " ".join(prompt_text) + " " + " ".join(body) + close
     inputs = _proc(text=[text], audio=[np.concatenate(prompt_audio)], padding=True, return_tensors="pt", sampling_rate=44100)
     plen = _proc.get_audio_prompt_len(inputs["decoder_attention_mask"])
     torch.manual_seed(seed)
@@ -181,6 +189,7 @@ def align(chunk, a):
             times[li][1] = e if times[li][1] is None else max(times[li][1], e)
     dur = len(a) / 24000
     # fill unmatched lines by interpolation between neighbours
+    missing = [t[0] is None for t in times]
     for li, t in enumerate(times):
         if t[0] is None:
             prev_end = next((times[j][1] for j in range(li - 1, -1, -1) if times[j][1] is not None), 0.0)
@@ -188,51 +197,84 @@ def align(chunk, a):
             t[0], t[1] = prev_end + .05, max(prev_end + .3, nxt - .05)
     for li, t in enumerate(times):
         t[0] = max(0.0, t[0] - .06); t[1] = min(dur, t[1] + .12)
+    align.missing = missing
     return times, score, " ".join(h[2] for h in heard)
+
+
+def ckey(c, refs):
+    return hashlib.sha1(json.dumps([c["who"], [l["say"] for l in c["lines"]], [VOICE_REF[w] for w in c["who"]],
+                                    [refs[VOICE_REF[w]] for w in c["who"]], 2]).encode()).hexdigest()[:12]
+
+
+def load_asr():
+    global _asr
+    if _asr is None:
+        from faster_whisper import WhisperModel
+        _asr = WhisperModel("small.en", device="cpu", compute_type="int8")
+
+
+def record(c, refs, label):
+    """Record one take (or reuse it). If a line went missing, split the take around it and retry.
+    Returns the list of takes that ended up covering these lines."""
+    c["key"] = key = ckey(c, refs)
+    path, jp = os.path.join(CH, key + ".wav"), os.path.join(CH, key + ".json")
+    if os.path.exists(path) and os.path.exists(jp):
+        entry = json.load(open(jp))
+        if "missing" not in entry["lines"][0]:                    # older take: listen to it again
+            load_asr()
+            a, _ = sf.read(path, dtype="float32")
+            times, score, heard = align(c, a)
+            for l, m in zip(entry["lines"], align.missing):
+                l["missing"] = m
+            json.dump(entry, open(jp, "w"), indent=1)
+    else:
+        best = None
+        for seed in range(3):
+            a = take(c, refs, seed)
+            times, score, heard = align(c, a)
+            miss = list(align.missing)
+            print(f"  {label} seed {seed} score {score:.2f} miss {sum(miss)} | {heard[:90]}", flush=True)
+            if best is None or (sum(miss), -score) < (sum(best[4]), -best[1]):
+                best = (a, score, times, heard, miss)
+            if score >= .82 and not any(miss):
+                break
+        a, score, times, heard, miss = best
+        a = a[:int(min(len(a) / 24000, times[-1][1] + .3) * 24000)]
+        sf.write(path, a, 24000)
+        entry = dict(who=c["who"], lines=[dict(l, start=round(t[0], 3), end=round(t[1], 3), missing=m)
+                                          for l, t, m in zip(c["lines"], times, miss)],
+                     score=round(score, 3), heard=heard, dur=round(len(a) / 24000, 3))
+        json.dump(entry, open(jp, "w"), indent=1)
+    miss = [l["missing"] for l in entry["lines"]]
+    if not any(miss) or len(c["lines"]) == 1:
+        return [c]
+    i = miss.index(True)
+    parts = [c["lines"][:i], c["lines"][i:i + 1], c["lines"][i + 1:]]
+    out = []
+    for k, ls in enumerate(parts):
+        if ls:
+            who = []
+            for l in ls:
+                if l["who"] not in who: who.append(l["who"])
+            sub = dict(who=who, lines=ls, est=sum(len(words(l["say"])) / 2.7 + .4 for l in ls))
+            out += record(sub, refs, f"{label}.{k}")
+    return out
 
 
 def main():
     refs = make_refs()
     os.makedirs(CH, exist_ok=True)
-    manifest_path = os.path.join(VOICE, "chunks.json")
-    manifest = json.load(open(manifest_path)) if os.path.exists(manifest_path) else {}
-    for k, v in manifest.items():                     # migrate to one json per take
-        jp = os.path.join(CH, k + ".json")
-        if not os.path.exists(jp):
-            json.dump(v, open(jp, "w"), indent=1)
     cl = chunks()
-    worker = os.environ.get("WORKER")                 # "i/n": take every n-th chunk starting at i
-    only = os.environ.get("ONLY")
     print(len(cl), "chunks", flush=True)
+    final = []
     for ci, c in enumerate(cl):
-        key = hashlib.sha1(json.dumps([c["who"], [l["say"] for l in c["lines"]], [VOICE_REF[w] for w in c["who"]]]).encode()).hexdigest()[:12]
-        c["key"] = key
-        path = os.path.join(CH, key + ".wav")
-        if only and str(ci) not in only.split(","):
-            continue
-        if worker and ci % int(worker.split("/")[1]) != int(worker.split("/")[0]):
-            continue
-        if os.path.exists(path) and os.path.exists(os.path.join(CH, key + ".json")):
-            continue
-        best = None
-        for seed in range(3):
-            a = take(c, refs, seed)
-            times, score, heard = align(c, a)
-            print(f"  chunk {ci} seed {seed} score {score:.2f} | {heard[:90]}", flush=True)
-            if best is None or score > best[1]:
-                best = (a, score, times, heard)
-            if score >= .82:
-                break
-        a, score, times, heard = best
-        sf.write(path, a, 24000)
-        entry = dict(who=c["who"], lines=[dict(l, start=round(t[0], 3), end=round(t[1], 3)) for l, t in zip(c["lines"], times)],
-                     score=round(score, 3), heard=heard, dur=round(len(a) / 24000, 3))
-        json.dump(entry, open(os.path.join(CH, key + ".json"), "w"), indent=1)
-    manifest = {c["key"]: json.load(open(os.path.join(CH, c["key"] + ".json")))
-                for c in cl if os.path.exists(os.path.join(CH, c["key"] + ".json"))}
-    json.dump(manifest, open(manifest_path, "w"), indent=1)
-    json.dump([dict(key=c["key"], who=c["who"], lines=[(l["shot"], l["ev"]) for l in c["lines"]]) for c in cl],
+        final += record(c, refs, f"chunk {ci}")
+    manifest = {c["key"]: json.load(open(os.path.join(CH, c["key"] + ".json"))) for c in final}
+    json.dump(manifest, open(os.path.join(VOICE, "chunks.json"), "w"), indent=1)
+    json.dump([dict(key=c["key"], who=c["who"], lines=[(l["shot"], l["ev"]) for l in c["lines"]]) for c in final],
               open(os.path.join(VOICE, "plan.json"), "w"), indent=1)
+    print("takes", len(final), "missing lines left",
+          sum(l["missing"] for c in final for l in manifest[c["key"]]["lines"]), flush=True)
 
 
 def raw():

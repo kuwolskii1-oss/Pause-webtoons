@@ -1,0 +1,20 @@
+{
+ "who": [
+  "V"
+ ],
+ "lines": [
+  {
+   "shot": "08",
+   "ev": 4,
+   "who": "V",
+   "text": "Sign here.",
+   "say": "Sign here.",
+   "start": 0.0,
+   "end": 1.0,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "sign here",
+ "dur": 1.3
+}

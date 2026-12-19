@@ -1,0 +1,20 @@
+{
+ "who": [
+  "W"
+ ],
+ "lines": [
+  {
+   "shot": "20",
+   "ev": 0,
+   "who": "W",
+   "text": "...that's hard.",
+   "say": "that's hard.",
+   "start": 0.0,
+   "end": 0.56,
+   "missing": false
+  }
+ ],
+ "score": 0.5,
+ "heard": "that's all",
+ "dur": 0.581
+}

@@ -1,0 +1,41 @@
+{
+ "who": [
+  "W",
+  "K"
+ ],
+ "lines": [
+  {
+   "shot": "05",
+   "ev": 2,
+   "who": "W",
+   "text": "It's elite.",
+   "say": "It's elite.",
+   "start": 0.0,
+   "end": 0.62,
+   "missing": false
+  },
+  {
+   "shot": "06",
+   "ev": 0,
+   "who": "K",
+   "text": "So u just casually lying on the floor at work.",
+   "say": "So you just casually lying on the floor at work.",
+   "start": 0.8,
+   "end": 2.76,
+   "missing": false
+  },
+  {
+   "shot": "07",
+   "ev": 0,
+   "who": "W",
+   "text": "Hmm? This is work.",
+   "say": "Hmm? This is work.",
+   "start": 3.12,
+   "end": 4.06,
+   "missing": false
+  }
+ ],
+ "score": 1.0,
+ "heard": "it's elite so you just casually lying on the floor at work hmm this is work",
+ "dur": 4.156
+}

@@ -1,0 +1,40 @@
+{
+ "who": [
+  "R"
+ ],
+ "lines": [
+  {
+   "shot": "21",
+   "ev": 0,
+   "who": "R",
+   "text": "I never said it.",
+   "say": "I never said it.",
+   "start": 0.0,
+   "end": 1.24,
+   "missing": false
+  },
+  {
+   "shot": "21",
+   "ev": 2,
+   "who": "R",
+   "text": "A kid in the back said it. Everybody quotes the kid.",
+   "say": "A kid in the back said it. Everybody quotes the kid.",
+   "start": 1.24,
+   "end": 4.0,
+   "missing": false
+  },
+  {
+   "shot": "21",
+   "ev": 4,
+   "who": "R",
+   "text": "I've been trying to say it right for twenty-eight years.",
+   "say": "I've been trying to say it right for twenty-eight years.",
+   "start": 4.28,
+   "end": 6.32,
+   "missing": false
+  }
+ ],
+ "score": 0.941,
+ "heard": "i never said it a kid in the back said it everybody quotes the kid i've been trying to say it right for 28 years",
+ "dur": 6.62
+}
