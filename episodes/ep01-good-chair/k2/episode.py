@@ -13,7 +13,7 @@ import cv2 as cv
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 EP = os.path.dirname(HERE)
-sys.path.insert(0, HERE)
+sys.path.insert(0, os.path.join(EP, "..", "..", "kit2"))
 import codexlib as L                                   # noqa: E402
 import render as RR                                    # noqa: E402
 import sets                                            # noqa: E402

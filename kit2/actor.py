@@ -145,6 +145,7 @@ class Actor:
         self.visible = True
         self.hold = None               # prop drawn between the hands
         self.cap_lift = 0.0
+        self.post = None               # (R, pivot, offset): whole-body transform (lying down, mid-air spin)
 
     # --- placement
     def place(self, x, z, facing=None, at=None):
@@ -178,7 +179,24 @@ class Actor:
         return n * self.scale + self.pos
 
     def head_world(self):
-        return self.neck_world() + arr(0, .2 * self.scale, 0)
+        h = self.neck_world() + arr(0, .2 * self.scale, 0)
+        if self.post is not None:
+            Rp, piv, off = self.post
+            h = (h - piv) @ Rp + piv + off
+        return h
+
+    def lie_face_down(self, x, z, head_toward):
+        """Flat on the floor, face down, head pointing at head_toward (x, z)."""
+        self.place(x, z, at=head_toward)
+        self.hip = .935
+        self.hands = {-1: ("local", arr(-.3, .35, -.05), 0, 0), 1: ("local", arr(.3, .35, -.05), 0, 0)}
+        a = -pi / 2                                    # pitch forward 90 degrees about the body's own x axis
+        Rb = self.R()
+        ax = Rb[0]                                     # body right axis in world
+        K_ = np.array([[0, -ax[2], ax[1]], [ax[2], 0, -ax[0]], [-ax[1], ax[0], 0]])
+        Rr = np.eye(3) + sin(a) * K_ + (1 - cos(a)) * K_ @ K_
+        self.post = (Rr.T, self.pos.copy(), arr(0, .2, 0))
+        self.head = [1.35, 0.0, 0.0]                   # cheek on the floor, face turned to the side
 
     # --- build geometry for this frame
     def build(self, t, dt):
@@ -189,7 +207,12 @@ class Actor:
         sc = self.scale
         for i in range(start, len(L.GEO)):
             p, c, n, m = L.GEO[i]
-            L.GEO[i] = ((p - self.pos) * sc + self.pos, c, n, m)
+            p = (p - self.pos) * sc + self.pos
+            if self.post is not None:
+                Rp, piv, off = self.post
+                p = (p - piv) @ Rp + piv + off
+                n = (n @ Rp).astype(np.float32)
+            L.GEO[i] = (p, c, n, m)
 
     def _build(self, t, dt):
         s = self.size
@@ -247,6 +270,8 @@ class Actor:
             for yy in np.arange(.02, .4, .09):
                 L.oval([0, yy, -.205 * self.belly], [.014] * 3, arr(90, 70, 50), 8)
             L.tube([0, -.05, -.2 * self.belly], [0, sh_y - .14, -.195 * self.belly], .006, arr(120, 96, 70))
+        if "tie" in self.extras:
+            L.flap([[-.035, .55, -.2], [.035, .55, -.2], [.055, .08, -.25], [-.055, .08, -.25]], arr(150, 46, 46))
         if "apron" in self.extras:
             L.curve([[-.12, .5, -.2], [-.16, .2, -.235], [-.15, -.05, -.24]], .004, lead)
         # ---------------- arms (IK to hand targets)
@@ -362,6 +387,17 @@ class Actor:
                 for b in (-1, 1):
                     L.oval([b * .148, .24, .04], [.03, .05, .085], hc, 14, tf)
                 L.oval([0, .24, .13], [.11, .05, .035], hc, 14, tf)
+            if "headphones" in self.extras:
+                for b in (-1, 1):
+                    L.oval([b * .17, .16, 0], [.035, .07, .07], arr(40, 40, 44), 14, tf)
+                L.curve([pt(.17 * sin(a2), .2 + .2 * cos(a2) ** .5 if cos(a2) > 0 else .2, .0) for a2 in np.linspace(-pi / 2, pi / 2, 9)], .012, arr(40, 40, 44))
+            if "cap" in self.extras:
+                cc = arr(*getattr(self, "cap_color", (60, 70, 120)))
+                L.oval([0, .33, .01], [.18, .11, .18], cc, 22, tf)
+                L.section([[0, .3, -.18], [0, .3, -.28]], [.12, .1], cc, .4, 14, tf) if False else None
+                u2 = np.linspace(-1, 1, 21)[None, :]; s2 = np.linspace(0, 1, 6)[:, None]
+                pp = vec(.15 * u2, .29 + 0 * s2, -.16 - s2 * .12 * np.sqrt(1 - .8 * u2 * u2))
+                L.draw(pp @ T + neck, cc * .9, np.broadcast_to(arr(0, 1, 0) @ T, pp.shape))
             if "glasses" in self.extras:
                 for b in (-1, 1):
                     L.curve([pt(b * .062 + .04 * sin(a2), .145 + .03 * cos(a2), -.165) for a2 in np.linspace(0, 2 * pi, 12)], .004, lead)

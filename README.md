@@ -10,7 +10,9 @@ Direction: a grounded, sitcom-style series. Scenes are filmed or generated with 
 - `tools/render.js` - renders an episode to MP4: `node tools/render.js episodes/01-bean-there` (needs Playwright + ffmpeg).
 - `series/concept.md` - the series concept: YouTube 16:9, about 3 min, world-jumping premise, production approach.
 - `series/production-method.md` - how an episode gets made: keyframes first, then short animated shots; model candidates and costs.
-- `episodes/ep01-good-chair/` - Episode 1 visual rough (draft 9): `shots.py` (master script + shot list), `cast.py` (character cut-outs from the pencil sheets), `build.py` (temp voices + staged rough render), `rough.mp4`, `shotlist.md`.
+- `kit2/` - the 3D rough engine, built on Codex's kit: Kim's faces + graphite cloth (`codexlib.py`), a rigged actor (`actor.py`), a CPU deferred renderer with shadows, AO, bounce, reflections, ink and hatching (`render.py`), shared sets (`sets.py`). See `series/render-tech.md`.
+- `episodes/ep01-good-chair/` - Episode 1 (draft 10): `shots.py` (script + shot list), `build.py` (Chatterbox voices + timing), `k2/` (kit2 staging + assembly), `rough3d.mp4` (3D rough), `rough.mp4` (2D cut-out rough), `shotlist.md`.
+- `episodes/ep02-grand-opening/` - Episode 2: `shots.py`, `voices.py` (Dia dialogue takes, two speakers at a time, listened back with Whisper), `sound.py` (generated ambience, crowd walla and foley), `build.py` (edit + mix + timing), `k2/` (1996 mattress store set, staging, VHS look, assembly).
 - `series/ep01-script.md` - Episode 1 script draft ("The Good Chair"), written to dial in the two personalities.
 - `series/pilot-barcelona.md` - pilot script: Kolurin (locs) and Kuwolskii (cap) in real-life Barcelona, plus the footage shot list.
 - `tools/composite.js` - draws an animated cartoon shot on a transparent layer and lays it over a real video plate: `node tools/composite.js <shot.html> <plate.mp4> <out.mp4>`.

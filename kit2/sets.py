@@ -244,3 +244,32 @@ def letter(ch, x, y, s, col, fr, rot):
             dx, dy = dx * cos(a) - dy * sin(a), dx * sin(a) + dy * cos(a)
             pts.append(np.array([x + dx, y + dy, -.05]) @ fr[0] + fr[1])
         L.curve(pts, .028 * s / .44, col)
+
+
+def image_quad(c0, du, dv, img, mat="paint", res=(240, 60)):
+    """A quad whose vertex colours sample an image (banners, signs, screens, posters)."""
+    import cv2 as cv
+    im = np.asarray(img, np.float32)
+    if im.ndim == 2:
+        im = np.repeat(im[..., None], 3, -1)
+    nu, nv = res
+    small = cv.resize(im[..., :3], (nu, nv), interpolation=cv.INTER_AREA)[::-1]   # v goes up
+    u = np.linspace(0, 1, nu)[None, :, None]; v = np.linspace(0, 1, nv)[:, None, None]
+    du, dv = np.asarray(du, float), np.asarray(dv, float)
+    p = np.asarray(c0, float) + u * du + v * dv
+    n = norm(np.cross(du, dv))
+    L.S["local"] = False; L.set_mat(MAT_ID[mat]); L.draw(p, small.astype(np.float32), np.broadcast_to(n, p.shape))
+
+
+def text_image(text, w=1200, h=200, fg=(200, 40, 40), bg=(250, 240, 200), font_px=150, bold=True, border=None):
+    from PIL import Image, ImageDraw, ImageFont
+    f = "/usr/share/fonts/opentype/inter/InterDisplay-" + ("Black.otf" if bold else "Bold.otf")
+    img = Image.new("RGB", (w, h), bg)
+    d = ImageDraw.Draw(img)
+    font = ImageFont.truetype(f, font_px)
+    while d.textlength(text, font=font) > w * .92 and font_px > 10:
+        font_px -= 4; font = ImageFont.truetype(f, font_px)
+    d.text((w / 2, h / 2), text, font=font, fill=fg, anchor="mm")
+    if border:
+        d.rectangle([4, 4, w - 5, h - 5], outline=border, width=8)
+    return np.array(img)
