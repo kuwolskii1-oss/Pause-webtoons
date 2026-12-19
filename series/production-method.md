@@ -55,6 +55,13 @@ A 78-second rough short made with ChatGPT Codex: 3D blocking (CMU motion capture
 - **Don't keep:** the look. Projected textures on 3D mannequins read as toys again (the "Roblox" problem), not as Kim's drawings. Use 3D only as invisible blocking for camera and staging, if at all.
 - **Format:** it's 3:4 vertical, a good fit for Shorts and Reels. Episodes stay 16:9; shorts like this can be the vertical companion format.
 
+## Temp voices: expressive, and always listened back
+- Kokoro sounded like "Siri from 2010": the speed was fine (180-220 wpm), but every line had the same flat, read-out shape. The roughs now use **Chatterbox** (free, local, runs on CPU at about 2x realtime). It has `exaggeration` for energy and `cfg` for looseness, set per character in `TAKES` in shots.py.
+- Each character's timbre comes from a short reference clip in `voice/ref/`. These clips are made from the old Kokoro takes, so they are all synthetic: no real person's voice.
+- **Every take is listened back** with Whisper before it's used. If a take doesn't say the line, it is re-rolled (up to 4 seeds). What was heard, the words per minute and any long pauses go to `voice/takes.json`. Lines that still don't match are printed as CHECK at the end of the build.
+- Interruptions and swallowed words are done for real: `Who the fuck~ // Fiddlesticks...` records the first chunk, then cuts it about 0.17 s into the bitten word, so you hear "fu—" and not a spelled-out letter.
+- Still temporary. The next step is the team's own voices, with explicit consent, cloned or re-recorded.
+
 ## Which video model: decide by test, not by blogs
 Candidates, from the research:
 

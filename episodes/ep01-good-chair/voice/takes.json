@@ -1,0 +1,640 @@
+{
+ "B-7dd30db4b725.wav": {
+  "line": "Cap off.",
+  "heard": "cap off.",
+  "match": 1.0,
+  "wpm": 231,
+  "pauses": [],
+  "seed": [
+   1
+  ]
+ },
+ "K-03a63e502bdc.wav": {
+  "line": "Elite, bro.",
+  "heard": "Elite, bro.",
+  "match": 1.0,
+  "wpm": 167,
+  "pauses": [],
+  "seed": [
+   2
+  ]
+ },
+ "K-0846fe64c57e.wav": {
+  "line": "It's crooked.",
+  "heard": "It's crooked.",
+  "match": 1.0,
+  "wpm": 194,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-0aef941837e3.wav": {
+  "line": "You still chewing.",
+  "heard": "You still chewing?",
+  "match": 1.0,
+  "wpm": 290,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-0de6b46bab97.wav": {
+  "line": "Show me the haircut.",
+  "heard": "Show me the haircut.",
+  "match": 1.0,
+  "wpm": 245,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-2101a6525c9c.wav": {
+  "line": "That's my chair.",
+  "heard": "That's my chair.",
+  "match": 1.0,
+  "wpm": 273,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-25a5a3fade20.wav": {
+  "line": "So what did we learn.",
+  "heard": "So what did we learn?",
+  "match": 1.0,
+  "wpm": 326,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-388059bc4ef5.wav": {
+  "line": "...which floor?",
+  "heard": "Which floor?",
+  "match": 1.0,
+  "wpm": 128,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-38c134185760.wav": {
+  "line": "Stop poking the man.",
+  "heard": "Stop poking the man.",
+  "match": 1.0,
+  "wpm": 218,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-45f0ef3d04d1.wav": {
+  "line": "Flash. There IS a flash. I was right. I'm never right.",
+  "heard": "Flash. There is a flash. I was right. I'm never right.",
+  "match": 1.0,
+  "wpm": 217,
+  "pauses": [
+   0.38
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "K-48bde79e424f.wav": {
+  "line": "What does that mean.",
+  "heard": "What does that mean?",
+  "match": 1.0,
+  "wpm": 316,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-4b5fa629b0a2.wav": {
+  "line": "So you just casually eating from a lunchbox with Kolurin written on it.",
+  "heard": "so you just casually eating from a lunchbox with Kalurin written on it.",
+  "match": 0.92,
+  "wpm": 206,
+  "pauses": [],
+  "seed": [
+   1
+  ]
+ },
+ "K-4f8c78714afd.wav": {
+  "line": "...put it back.",
+  "heard": "Put it back.",
+  "match": 1.0,
+  "wpm": 209,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-58d92e03f0c0.wav": {
+  "line": "That's brazy.",
+  "heard": "That's brazy.",
+  "match": 1.0,
+  "wpm": 200,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-58e5edd3de1a.wav": {
+  "line": "Rules. Don't touch nothing. Don't talk to nobody. Back before the flash.",
+  "heard": "Rules Don't touch nothing Don't talk to nobody Back before the flash",
+  "match": 1.0,
+  "wpm": 180,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-6887239312f6.wav": {
+  "line": "The... flash. There's always a flash.",
+  "heard": "The flash, there's always a flash.",
+  "match": 1.0,
+  "wpm": 142,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-7b0435b98ca4.wav": {
+  "line": "...okay.",
+  "heard": "Okay.",
+  "match": 1.0,
+  "wpm": 200,
+  "pauses": [],
+  "seed": [
+   3
+  ]
+ },
+ "K-8361c290a936.wav": {
+  "line": "Yah but your timing has to be elite.",
+  "heard": "Yeah, but your timing has to be elite.",
+  "match": 1.0,
+  "wpm": 242,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-90b42399de63.wav": {
+  "line": "We changed the photo.",
+  "heard": "We changed the photo.",
+  "match": 1.0,
+  "wpm": 255,
+  "pauses": [],
+  "seed": [
+   3
+  ]
+ },
+ "K-941322471b6f.wav": {
+  "line": "That's better.",
+  "heard": "That's better.",
+  "match": 1.0,
+  "wpm": 222,
+  "pauses": [],
+  "seed": [
+   2
+  ]
+ },
+ "K-a85438423c5b.wav": {
+  "line": "Don't sit in the chair.",
+  "heard": "Don't sit in the chair.",
+  "match": 1.0,
+  "wpm": 231,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-adb2d92af1f9.wav": {
+  "line": "I dunno, it's a photo.",
+  "heard": "I don't know, it's a photo.",
+  "match": 1.0,
+  "wpm": 419,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-ba56da3866c6.wav": {
+  "line": "...yeah. Yeah, it is.",
+  "heard": "Yeah, yeah, it is.",
+  "match": 1.0,
+  "wpm": 211,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-c3767c0c288b.wav": {
+  "line": "...is it?",
+  "heard": "Is it?",
+  "match": 1.0,
+  "wpm": 231,
+  "pauses": [],
+  "seed": [
+   3
+  ]
+ },
+ "K-ce4a24136b25.wav": {
+  "line": "He's in a photo!",
+  "heard": "He's in a photo.",
+  "match": 1.0,
+  "wpm": 293,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-d3e68f6e46a0.wav": {
+  "line": "Bro ate it twice.",
+  "heard": "Bro ate it twice.",
+  "match": 1.0,
+  "wpm": 207,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-d5aac19a7e72.wav": {
+  "line": "Who painted the sign?",
+  "heard": "Who painted the sign?",
+  "match": 1.0,
+  "wpm": 255,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-e33730c29fd8.wav": {
+  "line": "How did we do that.",
+  "heard": "How did we do that?",
+  "match": 1.0,
+  "wpm": 176,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-ef05e663fa6e.wav": {
+  "line": "Your dad never asked nobody's name twice.",
+  "heard": "Your dad never asked nobody's name twice.",
+  "match": 1.0,
+  "wpm": 179,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "M-7f0759f80af1.wav": {
+  "line": "Thirty years. Never once asked my name twice.",
+  "heard": "Thirty years. Never once asked my name twice.",
+  "match": 1.0,
+  "wpm": 152,
+  "pauses": [
+   0.64
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "M-b6e4e00543db.wav": {
+  "line": "Now you'll never have to ask.",
+  "heard": "Now you'll never have to ask.",
+  "match": 1.0,
+  "wpm": 237,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "M-ee70513393a8.wav": {
+  "line": "It's Dennis.",
+  "heard": "It's Dennis.",
+  "match": 1.0,
+  "wpm": 214,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-071e18ff8b0d.wav": {
+  "line": "He did. One afternoon. Everyone on the street knew where to go.",
+  "heard": "He did. One afternoon, everyone on the street knew where to go.",
+  "match": 1.0,
+  "wpm": 202,
+  "pauses": [
+   0.46,
+   0.6
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "O-084d81eba7d0.wav": {
+  "line": "I don't want a website. I want this.",
+  "heard": "I don't want a website, I want this.",
+  "match": 1.0,
+  "wpm": 253,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-16675c0c5ed6.wav": {
+  "line": "Well?",
+  "heard": "Well?",
+  "match": 1.0,
+  "wpm": 200,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-6b37a901f7f8.wav": {
+  "line": "I've kept it in a ziplock for forty years.",
+  "heard": "I've kept it in a Ziploc for 40 years.",
+  "match": 0.82,
+  "wpm": 250,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-be91023f224a.wav": {
+  "line": "My father's shop. People say I need a website.",
+  "heard": "my father's shop. People say I need a website.",
+  "match": 1.0,
+  "wpm": 220,
+  "pauses": [
+   0.66
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-0c6614df40cb.wav": {
+  "line": "He's not gonna remember.",
+  "heard": "he's not gonna remember.",
+  "match": 1.0,
+  "wpm": 218,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-0da9ddacfe8c.wav": {
+  "line": "It's all in the mind, bro.",
+  "heard": "It's all in the mind bro.",
+  "match": 1.0,
+  "wpm": 290,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-0e0d1d8058af.wav": {
+  "line": "So fix it.",
+  "heard": "So fix it.",
+  "match": 1.0,
+  "wpm": 273,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-1d856d863e0e.wav": {
+  "line": "Hmm?",
+  "heard": "Mm-hmm.",
+  "match": 1.0,
+  "wpm": 333,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-2140b1642ecd.wav": {
+  "line": "See. Way better.",
+  "heard": "See? Way better.",
+  "match": 1.0,
+  "wpm": 136,
+  "pauses": [
+   0.6
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-241da1f37bd7.wav": {
+  "line": "One time I said, that's my chair. Turned around, chair rolled into a lift. Doors closed. Never saw it again. No cap.",
+  "heard": "One time I said, that's my chair. Turned around, chair rolled into a lift. Doors closed, never saw it again. No cap.",
+  "match": 1.0,
+  "wpm": 171,
+  "pauses": [
+   0.56,
+   0.4,
+   0.52,
+   0.36
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-2c9caa1bd3d4.wav": {
+  "line": "What flash.",
+  "heard": "What flash?",
+  "match": 1.0,
+  "wpm": 158,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-334be624b1f6.wav": {
+  "line": "I'm not gonna sit in the chair.",
+  "heard": "I'm not gonna sit in the chair.",
+  "match": 1.0,
+  "wpm": 288,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-4c42be13d1b4.wav": {
+  "line": "So the site don't sell nothing. It's the sign, big, his letters. And one line.",
+  "heard": "so the site don't sell nothing. It's the sign, big, his letters, and one line.",
+  "match": 1.0,
+  "wpm": 149,
+  "pauses": [
+   0.5,
+   0.56,
+   0.38,
+   0.56
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-5b4d6ccbd326.wav": {
+  "line": "Way better.",
+  "heard": "way better.",
+  "match": 1.0,
+  "wpm": 150,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-5f36238756f0.wav": {
+  "line": "It's a lot of rice.",
+  "heard": "It's a lot of rice.",
+  "match": 1.0,
+  "wpm": 357,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-862e05fcaf08.wav": {
+  "line": "Whatchu mean. That could be anyone.",
+  "heard": "What you mean. That could be anyone.",
+  "match": 1.0,
+  "wpm": 175,
+  "pauses": [
+   0.4
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-95f28907a6c1.wav": {
+  "line": "Just a little off the top.",
+  "heard": "just a little off the top.",
+  "match": 1.0,
+  "wpm": 254,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-9b5bddf52f79.wav": {
+  "line": "Why.",
+  "heard": "Why?",
+  "match": 1.0,
+  "wpm": 188,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-a0b41ac0d8be.wav": {
+  "line": "We improved the photo.",
+  "heard": "We improved the photo.",
+  "match": 1.0,
+  "wpm": 207,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-a14e3b260c0f.wav": {
+  "line": "Then that's what we build. Somewhere everyone knows to go.",
+  "heard": "and that's what we build, somewhere everyone knows to go.",
+  "match": 0.9,
+  "wpm": 176,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-a3c47223c706.wav": {
+  "line": "One time I didn't sit down. Pigeon took the seat. Whole bus ride, me and this pigeon, eye contact. Never again.",
+  "heard": "One time I didn't sit down, Pigeon took the seat, whole bus ride, me and this Pigeon, eye contact, never again.",
+  "match": 1.0,
+  "wpm": 178,
+  "pauses": [
+   0.36,
+   0.54,
+   0.44
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-ae183120debc.wav": {
+  "line": "Haircuts are free if you leave fast.",
+  "heard": "Haircuts are free if you leave fast.",
+  "match": 1.0,
+  "wpm": 189,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-c2df2ff7e09b.wav": {
+  "line": "Hmm? I dunno.",
+  "heard": "Hmm? I don't know.",
+  "match": 1.0,
+  "wpm": 197,
+  "pauses": [
+   0.56
+  ],
+  "seed": [
+   1
+  ]
+ },
+ "W-e0896b2d6b87.wav": {
+  "line": "Yuh, you gotta clear your head bro. It's all in the mind.",
+  "heard": "Yeah, you gotta clear your head bro. It's all in the mind.",
+  "match": 1.0,
+  "wpm": 195,
+  "pauses": [
+   0.42,
+   0.4
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-e2b97d4e4200.wav": {
+  "line": "My guy. Sit. Take the good chair.",
+  "heard": "My guy. Sit. Take the good chair.",
+  "match": 1.0,
+  "wpm": 204,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-e8593bb36927.wav": {
+  "line": "Facts. One time I left a barber halfway. One side done. Three weeks, people only talked to my left side.",
+  "heard": "facts. One time, I left a barber halfway. One side done, three weeks, people only talked to my left side.",
+  "match": 1.0,
+  "wpm": 166,
+  "pauses": [
+   0.6,
+   0.74,
+   0.54
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-fa136057a7fa.wav": {
+  "line": "No idea. Sounded hard though.",
+  "heard": "No idea. Sounded hard though.",
+  "match": 1.0,
+  "wpm": 114,
+  "pauses": [
+   0.66
+  ],
+  "seed": [
+   0
+  ]
+ }
+}

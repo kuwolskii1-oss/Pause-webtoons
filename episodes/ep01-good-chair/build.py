@@ -3,23 +3,27 @@
 Build the Episode 1 visual rough: temp voices + the characters cut out of their
 sheets and staged in each shot, timed to the dialogue.
 
-    KOKORO_DIR=/path/with/kokoro-v1.0.onnx+voices-v1.0.bin  python build.py
+    python build.py              # Chatterbox voices (expressive, local, CPU is fine)
+    KOKORO_DIR=... python build.py --kokoro   # old flat Kokoro voices, fast
 
-Needs kokoro-onnx, soundfile, numpy, Pillow, opencv-python and ffmpeg. Voice takes
-are cached in voice/ (delete a file to re-record that line). Writes:
+Needs chatterbox-tts, faster-whisper, soundfile, numpy, scipy, Pillow, opencv-python
+and ffmpeg. Every new take is listened back to with Whisper: a take that doesn't say
+the line word-for-word is re-rolled (up to 4 seeds), and what was heard, the words per
+minute and any long pauses go to voice/takes.json. Takes are cached in voice/ (delete
+a file to re-record that line). Writes:
   rough.mp4      1920x1080, 24 fps: staged characters, temp voices, subtitles
   shotlist.md    every shot with its timecode and lines, for review
 This is the review step BEFORE any keyframe or video generation. Backgrounds and
 side characters (Mr. Odeh, the barber, the old man) are stand-ins.
 """
-import bisect, hashlib, math, os, subprocess, sys, textwrap
+import bisect, difflib, hashlib, json, math, os, re, subprocess, sys, textwrap
 import numpy as np, soundfile as sf
 from PIL import Image, ImageDraw, ImageFilter, ImageFont, ImageOps
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.abspath(os.path.join(HERE, "../.."))
 sys.path.insert(0, HERE)
-from shots import SHOTS, CAST, VOICES, NAMES, STUDIO, Y1974, INSERT  # noqa: E402
+from shots import SHOTS, CAST, TAKES, VOICES, NAMES, STUDIO, Y1974, INSERT  # noqa: E402
 from cast import pose  # noqa: E402
 
 W, H, FPS, SR = 1920, 1080, 24, 24000
@@ -38,26 +42,119 @@ f_place = ImageFont.truetype(FONT + "InterDisplay-Bold.otf", 34)
 
 
 # ------------------------------------------------------------------ voices + timing
-tts = None
-def voice(who, text):
-    """Synthesize one line with the temp cast; cached by content."""
-    global tts
-    spoken = text.split("|")[-1]
+KOKORO = "--kokoro" in sys.argv          # quick, flat draft voices instead of Chatterbox
+_tts, _cb, _asr = None, None, None
+TAKE_LOG = {}                             # line -> what the listen-back heard
+
+
+def heard(audio):
+    """Listen back: transcribe a take (faster-whisper) -> (text, words per minute, long pauses)."""
+    global _asr
+    from faster_whisper import WhisperModel
+    from scipy.signal import resample_poly
+    if _asr is None:
+        _asr = WhisperModel("small.en", device="cpu", compute_type="int8")
+    segs, _ = _asr.transcribe(resample_poly(audio, 2, 3).astype(np.float32), word_timestamps=True)
+    words = [w for sg in segs for w in sg.words]
+    if not words:
+        return "", 0, [], []
+    span = max(0.3, words[-1].end - words[0].start)
+    pauses = [round(b.start - a.end, 2) for a, b in zip(words, words[1:]) if b.start - a.end > 0.35]
+    return "".join(w.word for w in words).strip(), round(len(words) / span * 60), pauses, words
+
+
+SAME = {"whatchu": "what you", "wym": "what you mean", "yuh": "yeah", "yah": "yeah", "ya": "yeah",
+        "u": "you", "ur": "your", "gonna": "going to", "dunno": "don't know", "round": "around",
+        "mm": "hmm", "hm": "hmm", "mmhmm": "hmm", "mhm": "hmm", "uh": "", "um": ""}
+def norm(t):
+    t = re.sub(r"[^a-z' ]", " ", t.lower().replace("—", " ").replace("mm-hmm", "hmm").replace("~", ""))
+    return " ".join(SAME.get(w, w) for w in t.split()).split()
+
+
+def trim(audio):
+    loud = np.where(np.abs(audio) > 0.01)[0]
+    return audio[max(0, loud[0] - 400):loud[-1] + 1200] if len(loud) else audio
+
+
+def kokoro(who, spoken):
+    global _tts
+    from kokoro_onnx import Kokoro
     name, speed = VOICES[who]
-    key = hashlib.sha1(f"{name}{speed}{spoken}".encode()).hexdigest()[:12]
+    if _tts is None:
+        d = os.environ.get("KOKORO_DIR", ".")
+        _tts = Kokoro(os.path.join(d, "kokoro-v1.0.onnx"), os.path.join(d, "voices-v1.0.bin"))
+    audio, rate = _tts.create(spoken, voice=name, speed=speed, lang="en-us" if name[0] == "a" else "en-gb")
+    return audio
+
+
+def chatterbox(who, spoken):
+    """One chunk, up to 4 takes: keep the first the listen-back hears word-for-word, else the
+    closest. A chunk ending in ~ is cut off just after its last word starts ("Who the fu—")."""
+    global _cb
+    import torch
+    from chatterbox.tts import ChatterboxTTS
+    if _cb is None:
+        torch.set_num_threads(os.cpu_count())
+        _cb = ChatterboxTTS.from_pretrained(device="cpu")
+    ref, exa, cfg = TAKES[who]
+    cut = spoken.endswith("~")
+    say = spoken.rstrip("~").strip()
+    want = norm(say)[:-1] if cut else norm(say)
+    best = None
+    for seed in range(4):
+        torch.manual_seed(seed)
+        wav = _cb.generate(say + (" is" if cut else ""),
+                           audio_prompt_path=os.path.join(HERE, "voice/ref", ref + ".wav"),
+                           exaggeration=exa, cfg_weight=cfg)
+        audio = trim(wav.squeeze(0).numpy())
+        text, wpm, pauses, words = heard(audio)
+        got = norm(text)
+        if cut:                                   # find the bitten word, keep its first syllable
+            last = norm(say)[-1]
+            hit = [w for w in words if norm(w.word) and norm(w.word)[0][:2] == last[:2]]
+            if not hit:
+                continue
+            audio = audio[:int((hit[0].start + 0.17) * SR)]
+            audio[-480:] *= np.linspace(1, 0, 480)
+            got = got[:len(want)]
+        score = difflib.SequenceMatcher(None, want, got).ratio() if want else 1.0
+        if want == ["hmm"] and len(audio) < 2 * SR:
+            score = max(score, 0.9)               # "Hmm?" is a sound, not words
+        if best is None or score > best[0]:
+            best = (score, audio, text, wpm, pauses, seed)
+        if score >= 0.9:
+            break
+    return best
+
+
+def take(who, spoken):
+    """A line may be chunks joined by //, each recorded on its own (for interruptions)."""
+    parts = [p.strip() for p in spoken.split("//")]
+    outs = [chatterbox(who, p) for p in parts]
+    audio = np.concatenate([np.concatenate([o[1], np.zeros(int(0.1 * SR))]) for o in outs])[:-int(0.1 * SR)]
+    score = min(o[0] for o in outs)
+    return (score, audio, " // ".join(o[2] for o in outs), max(o[3] for o in outs),
+            sum((o[4] for o in outs), []), [o[5] for o in outs])
+
+
+def voice(who, text):
+    """One line in the temp cast's voice; cached by content in voice/."""
+    spoken = text.split("|")[-1]
+    tag = f"kokoro{VOICES[who]}" if KOKORO else f"cb{TAKES[who]}"
+    key = hashlib.sha1(f"{tag}{spoken}".encode()).hexdigest()[:12]
     path = os.path.join(HERE, "voice", f"{who}-{key}.wav")
     if not os.path.exists(path):
-        if tts is None:
-            from kokoro_onnx import Kokoro
-            d = os.environ.get("KOKORO_DIR", ".")
-            tts = Kokoro(os.path.join(d, "kokoro-v1.0.onnx"), os.path.join(d, "voices-v1.0.bin"))
-        audio, rate = tts.create(spoken, voice=name, speed=speed, lang="en-us" if name[0] == "a" else "en-gb")
-        assert rate == SR
-        loud = np.where(np.abs(audio) > 0.01)[0]
-        audio = audio[max(0, loud[0] - 400):loud[-1] + 1200]           # trim dead air
         os.makedirs(os.path.dirname(path), exist_ok=True)
-        sf.write(path, audio, SR)
-    return sf.read(path)[0]
+        if KOKORO:
+            sf.write(path, trim(kokoro(who, spoken)), SR)
+        else:
+            score, audio, text, wpm, pauses, seed = take(who, spoken)
+            sf.write(path, audio, SR)
+            TAKE_LOG[path] = dict(line=spoken, heard=text, match=round(score, 2), wpm=wpm, pauses=pauses, seed=seed)
+            print(f"  {who} {score:.2f} {wpm:>3}wpm  {text}", flush=True)
+    a = sf.read(path)[0]
+    rms = 20 * np.log10(np.sqrt(np.mean(a ** 2)) + 1e-9)
+    return a * 10 ** ((-20 - rms) / 2 / 20)     # halfway to -20 dB: even, but shouts stay louder
 
 
 def timeline():
@@ -228,6 +325,14 @@ def overlay(si, line):
 # ------------------------------------------------------------------ assemble
 def main():
     events, shot_span, mix, total = timeline()
+    log_path = os.path.join(HERE, "voice", "takes.json")
+    log = json.load(open(log_path)) if os.path.exists(log_path) else {}
+    log.update({os.path.basename(k): v for k, v in TAKE_LOG.items()})
+    used = {os.path.basename(f) for f in os.listdir(os.path.join(HERE, "voice"))}
+    json.dump({k: v for k, v in sorted(log.items()) if k in used}, open(log_path, "w"), indent=1)
+    bad = [v for v in log.values() if v["match"] < 0.9]
+    for v in bad:
+        print(f"  CHECK: '{v['line']}' was heard as '{v['heard']}'")
     starts = [e[0] for e in events]
 
     sheet = ["# Episode 1, \"The Good Chair\": shot list (draft 9)", "",

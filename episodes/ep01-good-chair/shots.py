@@ -28,9 +28,9 @@ SHOTS = [
     ("04", INSERT, "INSERT lunchbox lid", "Kolurin's finger jabs the lid: KOLURIN in big marker letters. Underlined twice.",
      [("hold", 1.0)]),
     ("05", STUDIO, "MCU Kuwolskii", "Still chewing.",
-     [("W", "Wym. That could be anyone.|What you mean. That could be anyone.", {"e": "serious"})]),
+     [("W", "Wym. That could be anyone.|Whatchu mean. That could be anyone.", {"e": "serious"})]),
     ("06", STUDIO, "MCU Kolurin", "To the empty room, like there's a jury. He nearly swears, then swerves.",
-     [("K", "Who the f— ...fiddlesticks is anyone. Niggas can't even have lunch round here.|Who the ff, fiddlesticks is anyone. Niggas can't even have lunch round here.", {"e": "glare"})]),
+     [("K", "Who the fu— fiddlesticks is anyone. Niggas can't even have lunch round here.|Who the fuck~ // Fiddlesticks is anyone. Niggas can't even have lunch round here.", {"e": "glare"})]),
     ("07", STUDIO, "MCU Kuwolskii", "Another bite. Gentle.",
      [("W", "Yuh, u gotta clear ur head bro. It's all in the mind.|Yuh, you gotta clear your head bro. It's all in the mind.", {"e": "grin"})]),
     ("08", STUDIO, "CU Kolurin", "He genuinely thinks about it.",
@@ -136,7 +136,7 @@ SHOTS = [
     ("51", STUDIO, "MCU Kuwolskii", "Dead serious.",
      [("W", "Facts. One time I left a barber halfway. One side done. Three weeks, people only talked to my left side.", {"e": "serious"})]),
     ("52", STUDIO, "CU Kolurin", "",
-     [("K", "Elite.", {"e": "frown"}), ("hold", 1.0)]),
+     [("K", "Elite, bro.", {"e": "frown"}), ("hold", 1.0)]),
     ("53", STUDIO, "WIDE door", "The door opens: Mr. Odeh, back early. Both panic. The screen is blank.",
      [("hold", 1.0), ("O", "Well?")]),
     ("54", STUDIO, "CU Kolurin", "Silence. He looks at the photo. Something actually lines up in his head.",
@@ -167,7 +167,18 @@ SHOTS = [
 CAST = {"11": "KWO", "13": "KWO", "18": "KWO", "20": "O", "23": "O", "25": "KWO", "36": "WB",
         "39": "WB", "40": "KWM", "42": "KM", "53": "KWO", "55": "O", "58": "KWO"}
 
-# Temp voices (Kokoro, free and local). Placeholders until the team's own voices.
+# Temp voices. Chatterbox (free, local, expressive) speaks every line in the timbre of
+# a reference clip in voice/ref/ (made from the old Kokoro takes, all synthetic):
+# (reference, exaggeration, cfg). Higher exaggeration = more energy; lower cfg = faster,
+# looser delivery. Placeholders until the team records their own voices (with consent).
+TAKES = {
+    "K": ("K", 0.75, 0.35),     # Kolurin: loud, quick, irritated
+    "W": ("W", 0.45, 0.45),     # Kuwolskii: unbothered, a beat slower
+    "O": ("O", 0.4, 0.5),       # Mr. Odeh: gentle
+    "B": ("B", 0.55, 0.4),      # the barber
+    "M": ("M", 0.35, 0.5),      # the old man
+}
+# Old Kokoro voices, kept so build.py --kokoro can still do a quick draft.
 VOICES = {
     "K": ("am_fenrir", 1.08),   # Kolurin: loud kind of stupid
     "W": ("am_echo", 0.96),     # Kuwolskii: calm kind of stupid
