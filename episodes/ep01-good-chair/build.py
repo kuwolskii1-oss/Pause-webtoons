@@ -28,7 +28,8 @@ from cast import pose  # noqa: E402
 
 W, H, FPS, SR = 1920, 1080, 24, 24000
 OW, OH = 2016, 1134               # oversize canvas, so every shot can push in slowly
-GAP = 0.12                         # default breath after a line
+GAP = 0.2                          # breath after a line, same speaker continues
+TURN = 0.35                        # extra beat when the other person answers (Smiling Friends: 0.6-1.0 s)
 DEFAULT_FACE = {"K": "frown", "W": "smirk"}
 COLORS = {"K": (232, 140, 72), "W": (120, 176, 232), "O": (214, 206, 190), "B": (214, 206, 190), "M": (214, 206, 190)}
 FONT = "/usr/share/fonts/opentype/inter/"
@@ -160,22 +161,26 @@ def voice(who, text):
 def timeline():
     """Events (start, shot index, line or None, line end) and the dialogue mix."""
     events, clips, t = [], [], 0.0
-    shot_span = []
+    shot_span, last, natural = [], None, False
     for si, (_, _, _, _, evs) in enumerate(SHOTS):
         shot_start = t
         for ev in evs:
             if ev[0] == "hold":
                 events.append((t, si, None, t))
                 t += ev[1]
+                natural = False
                 continue
             who, text = ev[0], ev[1]
             opts = ev[2] if len(ev) > 2 else {}
             a = voice(who, text)
+            if natural and who != last and opts.get("ov") is None:
+                t += TURN
             start = max(shot_start if opts.get("ov") is None else 0, t - opts.get("ov", 0))
             end = start + len(a) / SR
             events.append((start, si, (who, text, opts), end))
             clips.append((start, a))
             t = end + opts.get("gap", GAP)
+            last, natural = who, "gap" not in opts
         shot_span.append((shot_start, t))
     total = t
     mix = np.zeros(int((total + 1) * SR))
@@ -323,6 +328,33 @@ def overlay(si, line):
 
 
 # ------------------------------------------------------------------ assemble
+def export_timing(events, shot_span, total):
+    """timing.json for the 3D rough: shot spans, lines, and each speaker's mouth opening per frame."""
+    nf = math.ceil(total * FPS)
+    mouth = {w: [0.0] * nf for w in VOICES}
+    lines = []
+    for start, si, line, end in events:
+        if not line:
+            continue
+        who, text, opts = line
+        a = voice(who, text)
+        hop = SR // FPS
+        for k in range(0, len(a) // hop):
+            f = int(start * FPS) + k
+            if 0 <= f < nf:
+                mouth[who][f] = max(mouth[who][f], float(np.sqrt(np.mean(a[k * hop:(k + 1) * hop] ** 2))))
+        lines.append(dict(who=who, text=text.split("|")[0], start=round(start, 3), end=round(end, 3),
+                          shot=SHOTS[si][0], e=opts.get("e")))
+    for w in mouth:                                   # 0..1, a little smoothing, a gate for breath noise
+        m = np.array(mouth[w]); peak = np.percentile(m[m > 0], 95) if (m > 0).any() else 1
+        m = np.clip((m - 0.01) / max(peak, 1e-6), 0, 1)
+        mouth[w] = [round(float(v), 3) for v in np.convolve(m, [0.25, 0.5, 0.25], "same")]
+    shots = [dict(id=sh[0], scene=sh[1], framing=sh[2], desc=sh[3], start=round(a, 3), end=round(b, 3))
+             for sh, (a, b) in zip(SHOTS, shot_span)]
+    json.dump(dict(fps=FPS, total=round(total, 3), shots=shots, lines=lines, mouth=mouth),
+              open(os.path.join(HERE, "timing.json"), "w"))
+
+
 def main():
     events, shot_span, mix, total = timeline()
     log_path = os.path.join(HERE, "voice", "takes.json")
@@ -335,7 +367,7 @@ def main():
         print(f"  CHECK: '{v['line']}' was heard as '{v['heard']}'")
     starts = [e[0] for e in events]
 
-    sheet = ["# Episode 1, \"The Good Chair\": shot list (draft 9)", "",
+    sheet = ["# Episode 1, \"The Good Chair\": shot list (draft 10)", "",
              "Built from `shots.py` by `build.py`. Temp voices; the visual rough is `rough.mp4`.", "",
              "| Shot | Time | Framing | What we see | Lines |", "|---|---|---|---|---|"]
     for si, (shot, scene, framing, desc, evs) in enumerate(SHOTS):
@@ -348,6 +380,9 @@ def main():
 
     wav = os.path.join(HERE, "voice", "_mix.wav")
     sf.write(wav, mix, SR)
+    export_timing(events, shot_span, total)
+    if "--timing-only" in sys.argv:
+        return
     ff = subprocess.Popen(["ffmpeg", "-nostdin", "-v", "error", "-y", "-f", "rawvideo", "-pix_fmt", "rgb24",
                            "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-", "-i", wav, "-c:v", "libx264", "-crf", "27", "-tune", "stillimage",
                            "-preset", "medium", "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest",

@@ -49,6 +49,28 @@
    0
   ]
  },
+ "K-153a07cb6b9c.wav": {
+  "line": "We're in it.",
+  "heard": "We're in it.",
+  "match": 1.0,
+  "wpm": 310,
+  "pauses": [],
+  "seed": [
+   1
+  ]
+ },
+ "K-1a921ae23093.wav": {
+  "line": "No. I'm here to remove you.",
+  "heard": "No, I'm here to remove you.",
+  "match": 1.0,
+  "wpm": 178,
+  "pauses": [
+   0.36
+  ],
+  "seed": [
+   0
+  ]
+ },
  "K-2101a6525c9c.wav": {
   "line": "That's my chair.",
   "heard": "That's my chair.",
@@ -84,6 +106,28 @@
   "heard": "Stop poking the man.",
   "match": 1.0,
   "wpm": 218,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-3f17776debe9.wav": {
+  "line": "Okay. We just move him.",
+  "heard": "Okay, we just move him.",
+  "match": 1.0,
+  "wpm": 214,
+  "pauses": [
+   0.46
+  ],
+  "seed": [
+   1
+  ]
+ },
+ "K-418340fcdfb2.wav": {
+  "line": "Where's my lunchbox.",
+  "heard": "Where's my lunchbox?",
+  "match": 1.0,
+  "wpm": 170,
   "pauses": [],
   "seed": [
    0
@@ -161,6 +205,26 @@
    0
   ]
  },
+ "K-6e974581fb63.wav": {
+  "line": "Then why are you here.",
+  "heard": "then why are you here?",
+  "match": 1.0,
+  "wpm": 288,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-71e4a83b3842.wav": {
+  "line": "He went home.",
+  "heard": "He went home.",
+  "match": 1.0,
+  "wpm": 429,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
  "K-7b0435b98ca4.wav": {
   "line": "...okay.",
   "heard": "Okay.",
@@ -176,6 +240,26 @@
   "heard": "Yeah, but your timing has to be elite.",
   "match": 1.0,
   "wpm": 242,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-84c56ec208a4.wav": {
+  "line": "...I ate it.",
+  "heard": "I ate it.",
+  "match": 1.0,
+  "wpm": 196,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-8ade4ec0f2d3.wav": {
+  "line": "That's not removing him, that's just, uh~",
+  "heard": "That's not removing him, that's just, uh, is.",
+  "match": 1.0,
+  "wpm": 245,
   "pauses": [],
   "seed": [
    0
@@ -201,6 +285,26 @@
    2
   ]
  },
+ "K-9f1a123e3adf.wav": {
+  "line": "You could just... go home. And tell her.",
+  "heard": "you could just go home and tell her.",
+  "match": 1.0,
+  "wpm": 169,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-a0752726b0df.wav": {
+  "line": "Cool. For the shop?",
+  "heard": "Cool for the shop?",
+  "match": 1.0,
+  "wpm": 231,
+  "pauses": [],
+  "seed": [
+   1
+  ]
+ },
  "K-a85438423c5b.wav": {
   "line": "Don't sit in the chair.",
   "heard": "Don't sit in the chair.",
@@ -221,11 +325,31 @@
    0
   ]
  },
+ "K-b4ce8a2ee9d7.wav": {
+  "line": "We can't put him back.",
+  "heard": "We can't put him back?",
+  "match": 1.0,
+  "wpm": 288,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
  "K-ba56da3866c6.wav": {
   "line": "...yeah. Yeah, it is.",
   "heard": "Yeah, yeah, it is.",
   "match": 1.0,
   "wpm": 211,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-c1c7a75ad13f.wav": {
+  "line": "We can't do that.",
+  "heard": "We can't do that.",
+  "match": 1.0,
+  "wpm": 245,
   "pauses": [],
   "seed": [
    0
@@ -281,11 +405,83 @@
    0
   ]
  },
+ "K-ed2d8b748315.wav": {
+  "line": "You could just go home and tell her.",
+  "heard": "You could just go home and tell her.",
+  "match": 1.0,
+  "wpm": 407,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
  "K-ef05e663fa6e.wav": {
   "line": "Your dad never asked nobody's name twice.",
   "heard": "Your dad never asked nobody's name twice.",
   "match": 1.0,
   "wpm": 179,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-f57109312bb0.wav": {
+  "line": "Use the wedding photo. He's in that one.",
+  "heard": "Use the wedding photo, he's in that one.",
+  "match": 1.0,
+  "wpm": 270,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "K-fabe170360a8.wav": {
+  "line": "So like... crop him?",
+  "heard": "So like, crop him?",
+  "match": 1.0,
+  "wpm": 226,
+  "pauses": [
+   0.38
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "M-08b49e60c662.wav": {
+  "line": "You here for a cut?",
+  "heard": "You here for a cut?",
+  "match": 1.0,
+  "wpm": 306,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "M-4c20383ce59a.wav": {
+  "line": "Huh.",
+  "heard": "Huh.",
+  "match": 1.0,
+  "wpm": 200,
+  "pauses": [],
+  "seed": [
+   2
+  ]
+ },
+ "M-5c88bc7061dc.wav": {
+  "line": "Thirty years I've been coming here. Never needed a haircut.",
+  "heard": "Thirty years I've been coming here, never needed a haircut.",
+  "match": 1.0,
+  "wpm": 176,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "M-6c5501c80ba4.wav": {
+  "line": "My wife thinks I'm at work.",
+  "heard": "My wife thinks I'm at work.",
+  "match": 1.0,
+  "wpm": 212,
   "pauses": [],
   "seed": [
    0
@@ -299,6 +495,56 @@
   "pauses": [
    0.64
   ],
+  "seed": [
+   0
+  ]
+ },
+ "M-7f5639e9e019.wav": {
+  "line": "Okay.",
+  "heard": "Okay.",
+  "match": 1.0,
+  "wpm": 200,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "M-9512e6860597.wav": {
+  "line": "Okay. Bye.",
+  "heard": "Okay, bye.",
+  "match": 1.0,
+  "wpm": 109,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "M-99af9256287a.wav": {
+  "line": "Oh.",
+  "heard": "Oh.",
+  "match": 1.0,
+  "wpm": 200,
+  "pauses": [],
+  "seed": [
+   2
+  ]
+ },
+ "M-abc2eeb5a2af.wav": {
+  "line": "Never thought of that.",
+  "heard": "Never thought of that.",
+  "match": 1.0,
+  "wpm": 308,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "M-b1f2c4f897f8.wav": {
+  "line": "I got fired in 1951.",
+  "heard": "I got fired in 1951.",
+  "match": 1.0,
+  "wpm": 161,
+  "pauses": [],
   "seed": [
    0
   ]
@@ -318,6 +564,16 @@
   "heard": "It's Dennis.",
   "match": 1.0,
   "wpm": 214,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-0373bba2ed4f.wav": {
+  "line": "I want the website to have this photo.",
+  "heard": "I want the website to have this photo.",
+  "match": 1.0,
+  "wpm": 286,
   "pauses": [],
   "seed": [
    0
@@ -346,12 +602,54 @@
    0
   ]
  },
+ "O-0cc82faf5b5b.wav": {
+  "line": "Mm. Yes.",
+  "heard": "Mmm, yes.",
+  "match": 0.5,
+  "wpm": 125,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-0d37fb4ba6a8.wav": {
+  "line": "Dennis is gone.",
+  "heard": "Dennis is gone.",
+  "match": 1.0,
+  "wpm": 250,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
  "O-16675c0c5ed6.wav": {
   "line": "Well?",
   "heard": "Well?",
   "match": 1.0,
   "wpm": 200,
   "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-24ac880c8143.wav": {
+  "line": "...yes.",
+  "heard": "Yes?",
+  "match": 1.0,
+  "wpm": 200,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-4936c55220de.wav": {
+  "line": "No. I want him to not be there.",
+  "heard": "No, I want him to not be there.",
+  "match": 1.0,
+  "wpm": 222,
+  "pauses": [
+   0.4
+  ],
   "seed": [
    0
   ]
@@ -366,6 +664,90 @@
    0
   ]
  },
+ "O-6bd296f77829.wav": {
+  "line": "Without Dennis.",
+  "heard": "without Dennis.",
+  "match": 1.0,
+  "wpm": 158,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-7539e7955e10.wav": {
+  "line": "I need a website.",
+  "heard": "I need a website.",
+  "match": 1.0,
+  "wpm": 333,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-7a1dfa9f7ba7.wav": {
+  "line": "...put him back.",
+  "heard": "Put him back.",
+  "match": 1.0,
+  "wpm": 310,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-7ea8731ad059.wav": {
+  "line": "He came to my father's funeral. Sat on the bench at the back.",
+  "heard": "He came to my father's funeral, sat on the bench at the back.",
+  "match": 1.0,
+  "wpm": 275,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-8264033f33cd.wav": {
+  "line": "My wedding photo. He's in it. I didn't invite him.",
+  "heard": "My wedding photo. He's in it. I didn't invite him.",
+  "match": 1.0,
+  "wpm": 183,
+  "pauses": [
+   0.56
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "O-a0a1cd1d05e2.wav": {
+  "line": "Dennis sat on that bench thirty years. Never paid for a haircut. Never got one. Just sat there.",
+  "heard": "Dennis sat on that bench 30 years, never paid for a haircut, never got one, just sat there.",
+  "match": 0.97,
+  "wpm": 209,
+  "pauses": [
+   0.42
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "O-a2c79a15304d.wav": {
+  "line": "Where did he go?",
+  "heard": "Where did he go?",
+  "match": 1.0,
+  "wpm": 343,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-aabdac1f8c01.wav": {
+  "line": "He's in every photo we have.",
+  "heard": "He's in every photo we have.",
+  "match": 1.0,
+  "wpm": 202,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
  "O-be91023f224a.wav": {
   "line": "My father's shop. People say I need a website.",
   "heard": "my father's shop. People say I need a website.",
@@ -374,6 +756,56 @@
   "pauses": [
    0.66
   ],
+  "seed": [
+   0
+  ]
+ },
+ "O-c26cb0784a30.wav": {
+  "line": "Only one who brought food.",
+  "heard": "only one who brought food.",
+  "match": 1.0,
+  "wpm": 227,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-d8963a52d1e7.wav": {
+  "line": "That's Dennis.",
+  "heard": "That's Dennis.",
+  "match": 1.0,
+  "wpm": 286,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-e9b8cec3917a.wav": {
+  "line": "For Dennis.",
+  "heard": "for Dennis.",
+  "match": 1.0,
+  "wpm": 261,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "O-f302c420563b.wav": {
+  "line": "Like he never came.",
+  "heard": "like he never came.",
+  "match": 1.0,
+  "wpm": 293,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-0936ba04e28e.wav": {
+  "line": "Yeah we can do that.",
+  "heard": "Yeah, we can do that.",
+  "match": 1.0,
+  "wpm": 313,
+  "pauses": [],
   "seed": [
    0
   ]
@@ -401,6 +833,16 @@
  "W-0e0d1d8058af.wav": {
   "line": "So fix it.",
   "heard": "So fix it.",
+  "match": 1.0,
+  "wpm": 273,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-1beba52cc6a4.wav": {
+  "line": "Could be anyone.",
+  "heard": "could be anyone.",
   "match": 1.0,
   "wpm": 273,
   "pauses": [],
@@ -465,6 +907,16 @@
    0
   ]
  },
+ "W-46e77feb91bd.wav": {
+  "line": "Bet.",
+  "heard": "bet.",
+  "match": 1.0,
+  "wpm": 176,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
  "W-4c42be13d1b4.wav": {
   "line": "So the site don't sell nothing. It's the sign, big, his letters. And one line.",
   "heard": "so the site don't sell nothing. It's the sign, big, his letters, and one line.",
@@ -475,6 +927,19 @@
    0.56,
    0.38,
    0.56
+  ],
+  "seed": [
+   0
+  ]
+ },
+ "W-55f11db39bd4.wav": {
+  "line": "One time I removed a guy from a group photo. Just asked him to leave. Before the photo.",
+  "heard": "One time, I removed a guy from a group photo, just asked him to leave, before the photo.",
+  "match": 1.0,
+  "wpm": 199,
+  "pauses": [
+   0.48,
+   0.44
   ],
   "seed": [
    0
@@ -500,6 +965,16 @@
    0
   ]
  },
+ "W-77d866623a09.wav": {
+  "line": "Dennis isn't.",
+  "heard": "Dennis isn't.",
+  "match": 1.0,
+  "wpm": 109,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
  "W-862e05fcaf08.wav": {
   "line": "Whatchu mean. That could be anyone.",
   "heard": "What you mean. That could be anyone.",
@@ -508,6 +983,16 @@
   "pauses": [
    0.4
   ],
+  "seed": [
+   0
+  ]
+ },
+ "W-93c6cc5b7987.wav": {
+  "line": "Yeah.",
+  "heard": "Yeah.",
+  "match": 1.0,
+  "wpm": 200,
+  "pauses": [],
   "seed": [
    0
   ]
@@ -576,6 +1061,16 @@
    0
   ]
  },
+ "W-b1bb80e685fb.wav": {
+  "line": "Worked though.",
+  "heard": "worked, though.",
+  "match": 1.0,
+  "wpm": 146,
+  "pauses": [],
+  "seed": [
+   0
+  ]
+ },
  "W-c2df2ff7e09b.wav": {
   "line": "Hmm? I dunno.",
   "heard": "Hmm? I don't know.",
@@ -586,6 +1081,16 @@
   ],
   "seed": [
    1
+  ]
+ },
+ "W-d49a993d632a.wav": {
+  "line": "Yo. Flash.",
+  "heard": "Yo Flash.",
+  "match": 1.0,
+  "wpm": 109,
+  "pauses": [],
+  "seed": [
+   0
   ]
  },
  "W-e0896b2d6b87.wav": {
@@ -607,6 +1112,18 @@
   "match": 1.0,
   "wpm": 204,
   "pauses": [],
+  "seed": [
+   0
+  ]
+ },
+ "W-e4b1d9986c54.wav": {
+  "line": "So... crop him or?",
+  "heard": "So, crop him or...",
+  "match": 1.0,
+  "wpm": 122,
+  "pauses": [
+   0.52
+  ],
   "seed": [
    0
   ]
