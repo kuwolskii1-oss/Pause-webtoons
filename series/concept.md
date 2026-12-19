@@ -3,7 +3,7 @@
 ## Format
 - **YouTube only**, horizontal **16:9** (1920×1080), about **3 minutes** per episode.
 - **No voices for now.** Visual storytelling plus captions/on-screen text until a voice model is chosen (the team's own cloned voices are the likely plan).
-- Tone: **grounded, mature, sitcom-like.** Humour from character and situation, not slapstick.
+- Tone: **full Smiling Friends.** Deadpan, grounded delivery of absurd things. Awkward silences held too long. Nobody comments on the weird stuff. Sudden dark or physical jokes played completely straight. Heart underneath, never announced.
 
 ## The show
 Kolurin and Kuwolskii run Pause, a web design studio. Each episode they travel into another **reality** (anime, noir, stop-motion, real-world cities, games, paintings: any style), live in it, learn something about how art and design work there, then come back to **home base** and turn it into a design for a client.
